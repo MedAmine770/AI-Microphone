@@ -1,0 +1,25 @@
+{
+  "name": "clearmic",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@jitsi/rnnoise-wasm": "^0.2.1",
+    "@types/node": "^26.6.12",
+    "binaryen": "^132.0.0",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vitest": "^4.1.12"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "eval": "bash eval/run.sh",
+    "sitecheck": "cd sitecheck && node build.mjs && cd .. && node sitecheck/run.ts",
+    "build:rnnoise-js": "node scripts/build-rnnoise-js.mjs"
+  }
+}

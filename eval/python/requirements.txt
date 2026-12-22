@@ -1,0 +1,4 @@
+numpy
+scipy
+pesq
+pystoi

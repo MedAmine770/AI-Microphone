@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "ClearMic site check",
+  "version": "0.0.1",
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["probe-main.js"], "run_at": "document_start", "world": "MAIN", "all_frames": false },
+    { "matches": ["<all_urls>"], "js": ["probe-isolated.js"], "run_at": "document_start", "all_frames": false }
+  ],
+  "web_accessible_resources": [{ "resources": ["probe-worklet.js", "rnnoise.wasm"], "matches": ["<all_urls>"] }]
+}

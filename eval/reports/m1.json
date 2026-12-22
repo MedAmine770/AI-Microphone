@@ -1,0 +1,5602 @@
+[
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999960424234,
+  "tone": 0.00472024516201862
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 3.2481932640075684,
+  "stoi": 0.9889436268532463,
+  "tone": 0.24043074812650803
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 3.6982309818267822,
+  "stoi": 0.9926304781460744,
+  "tone": 0.359151523747287
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 3.2777366638183594,
+  "stoi": 0.9938673603188435,
+  "tone": 0.07756779289799216
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 3.907095193862915,
+  "stoi": 0.9923903879253457,
+  "tone": 0.2559438935623888
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.3477725982666016,
+  "stoi": 0.9683233503097278,
+  "tone": 0.9701932808111332
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 1.9670665264129639,
+  "stoi": 0.9689933026354007,
+  "tone": 0.3618780151599188
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 1.9866986274719238,
+  "stoi": 0.9713773369702956,
+  "tone": 0.45231031666296595
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 1.996044635772705,
+  "stoi": 0.9711456982303271,
+  "tone": 0.24075808544609759
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.3259601593017578,
+  "stoi": 0.9610113160132521,
+  "tone": 1.0415647204040666
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 2.7251718044281006,
+  "stoi": 0.992383573272376,
+  "tone": 0.05259536793043177
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 3.2342889308929443,
+  "stoi": 0.9832414107496504,
+  "tone": 0.24734349728506938
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 3.398711919784546,
+  "stoi": 0.9887467289400723,
+  "tone": 0.38735479404887685
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 3.2664196491241455,
+  "stoi": 0.9880657228962271,
+  "tone": 0.06447265825034403
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 2.6090662479400635,
+  "stoi": 0.9846648859771635,
+  "tone": 0.26875066137658266
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.3451316356658936,
+  "stoi": 0.9746280259562916,
+  "tone": 10.124138215647196
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 2.858952283859253,
+  "stoi": 0.9599628629989869,
+  "tone": 9.786779788412483
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 3.6540026664733887,
+  "stoi": 0.9683878035146499,
+  "tone": 9.639743311862782
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.052194833755493,
+  "stoi": 0.9666782401707676,
+  "tone": 9.944392203649686
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 3.4080650806427,
+  "stoi": 0.964502650978986,
+  "tone": 9.976846761041216
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 4.551204681396484,
+  "stoi": 0.9998879857027924,
+  "tone": 0.003971929833983189
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 2.9749889373779297,
+  "stoi": 0.9874132352655195,
+  "tone": 0.34277633668949686
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.5050547122955322,
+  "stoi": 0.9956235298604336,
+  "tone": 0.2866174524519221
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.222860097885132,
+  "stoi": 0.9948757545125295,
+  "tone": 0.0848664126143631
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.4472615718841553,
+  "stoi": 0.9899531037148577,
+  "tone": 0.3759314734570485
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.1225438117980957,
+  "stoi": 0.9796377879952229,
+  "tone": 0.5380932949273571
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 2.1878466606140137,
+  "stoi": 0.9357461238236722,
+  "tone": 0.7872115368578538
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.0533504486083984,
+  "stoi": 0.95800862727097,
+  "tone": 0.4956273963451928
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 2.269803285598755,
+  "stoi": 0.9128278375882793,
+  "tone": 1.326994021548207
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 2.8314859867095947,
+  "stoi": 0.9707186790433642,
+  "tone": 0.6691301925569617
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.6981199979782104,
+  "stoi": 0.855606422132427,
+  "tone": 6.461871606900321
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.172459602355957,
+  "stoi": 0.8980781772697133,
+  "tone": 7.693349906138691
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.1545774936676025,
+  "stoi": 0.906666889458071,
+  "tone": 6.9030400189183085
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.2317259311676025,
+  "stoi": 0.9059014201360053,
+  "tone": 7.677259927302767
+ },
+ {
+  "clip": "ls_M_61-70968-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.6860746145248413,
+  "stoi": 0.8436318247075371,
+  "tone": 6.510829572783393
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643805980682373,
+  "stoi": 0.9999999937736985,
+  "tone": 0.004613114095175853
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.48772668838501,
+  "stoi": 0.9946482415179254,
+  "tone": 0.4714080750073294
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.496255874633789,
+  "stoi": 0.9964637462500306,
+  "tone": 0.3300252361364855
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.48734712600708,
+  "stoi": 0.9993931608998021,
+  "tone": 0.018230102130887913
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.498960018157959,
+  "stoi": 0.9947538727020183,
+  "tone": 0.45716852256854856
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.2381682395935059,
+  "stoi": 0.973171987844334,
+  "tone": 0.7213663925401868
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.5526235103607178,
+  "stoi": 0.9744881937549043,
+  "tone": 0.5973479148331309
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.5276105403900146,
+  "stoi": 0.9770332276133036,
+  "tone": 0.4969565354144135
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.591421365737915,
+  "stoi": 0.97789873865858,
+  "tone": 0.35751513873496854
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.2347337007522583,
+  "stoi": 0.9688901979069238,
+  "tone": 0.8030323473510753
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.7306911945343018,
+  "stoi": 0.976932749281406,
+  "tone": 0.11172549505083396
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.6502718925476074,
+  "stoi": 0.9766895763426592,
+  "tone": 0.39043530443156704
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.657252073287964,
+  "stoi": 0.978489448447402,
+  "tone": 0.28733521874470824
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.6877100467681885,
+  "stoi": 0.9816243349666461,
+  "tone": 0.1008335011191915
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.7970695495605469,
+  "stoi": 0.9707567901191312,
+  "tone": 0.5515818699338312
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.336963176727295,
+  "stoi": 0.9543709675790442,
+  "tone": 9.796200377790028
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 4.369698524475098,
+  "stoi": 0.9516688930143429,
+  "tone": 8.872928988225507
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.4258341789245605,
+  "stoi": 0.960891196421455,
+  "tone": 8.099884408321554
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 4.340097427368164,
+  "stoi": 0.9546626733025725,
+  "tone": 9.755806721889474
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.366398334503174,
+  "stoi": 0.95112918038359,
+  "tone": 8.91026071924768
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.7061140537261963,
+  "stoi": 0.999905450884296,
+  "tone": 0.0054379193388219465
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.565843343734741,
+  "stoi": 0.9877520859923746,
+  "tone": 0.49008734943345583
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.835318088531494,
+  "stoi": 0.9993093942890189,
+  "tone": 0.10381848703960925
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.8260676860809326,
+  "stoi": 0.999212604945599,
+  "tone": 0.033647033513166176
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.417081117630005,
+  "stoi": 0.9879168121567719,
+  "tone": 0.4742290929515348
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.7840750217437744,
+  "stoi": 0.9923723888701924,
+  "tone": 0.3903774462795838
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.7909090518951416,
+  "stoi": 0.9845760174551519,
+  "tone": 0.6909305932607405
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.8655972480773926,
+  "stoi": 0.9888489057820912,
+  "tone": 0.5873228757200005
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.853038787841797,
+  "stoi": 0.9699596720088625,
+  "tone": 1.133111740846314
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.775153875350952,
+  "stoi": 0.9876126259525158,
+  "tone": 0.6126650471803978
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.3277993202209473,
+  "stoi": 0.8186076614943628,
+  "tone": 3.94054719063323
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.9756698608398438,
+  "stoi": 0.8479210377606237,
+  "tone": 4.403255135811996
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.8169045448303223,
+  "stoi": 0.8562235971721388,
+  "tone": 3.941481828328498
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.060246229171753,
+  "stoi": 0.8546958217020183,
+  "tone": 5.276868938209988
+ },
+ {
+  "clip": "ls_F_121-121726-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.3041346073150635,
+  "stoi": 0.8092346903031843,
+  "tone": 3.5233049228170046
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999944926633,
+  "tone": 0.006732274531243674
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.448537349700928,
+  "stoi": 0.9927403275081642,
+  "tone": 0.40334302771142994
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.462717533111572,
+  "stoi": 0.9960616971923564,
+  "tone": 0.4786291093280756
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.365154266357422,
+  "stoi": 0.9986648289239561,
+  "tone": 0.06505568906806995
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.475568771362305,
+  "stoi": 0.9929616201344136,
+  "tone": 0.4169470997998168
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.2212492227554321,
+  "stoi": 0.9605786290995117,
+  "tone": 2.7198616282665875
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.1768081188201904,
+  "stoi": 0.9670810801717218,
+  "tone": 0.5573244891605277
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.1726067066192627,
+  "stoi": 0.9704305718819871,
+  "tone": 0.5348677523902742
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.2181835174560547,
+  "stoi": 0.9727200561176771,
+  "tone": 0.45177009149246117
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.231101155281067,
+  "stoi": 0.9504075252289896,
+  "tone": 2.8844653679726817
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.510788917541504,
+  "stoi": 0.9557579796728538,
+  "tone": 0.5591517421465697
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.3129122257232666,
+  "stoi": 0.9654959967144777,
+  "tone": 0.5936724467433633
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.389491081237793,
+  "stoi": 0.9691128495821929,
+  "tone": 0.5758794555842006
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.319713830947876,
+  "stoi": 0.9717257724316475,
+  "tone": 0.20389647610143374
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.645918607711792,
+  "stoi": 0.950512358866245,
+  "tone": 0.8270342089706482
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.421924114227295,
+  "stoi": 0.9623707514597872,
+  "tone": 9.686404046584387
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 4.409925937652588,
+  "stoi": 0.9599428814207518,
+  "tone": 8.77094908321361
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.484493732452393,
+  "stoi": 0.9692857103084926,
+  "tone": 7.915179688099155
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 4.397803783416748,
+  "stoi": 0.96255692579799,
+  "tone": 9.49041632505019
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.431612968444824,
+  "stoi": 0.9593752728503983,
+  "tone": 8.892715053155671
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 4.0956525802612305,
+  "stoi": 0.9998085678595171,
+  "tone": 0.03957600720244869
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.95460844039917,
+  "stoi": 0.9937364307032097,
+  "tone": 0.423208924558076
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 4.289577960968018,
+  "stoi": 0.9984140491647702,
+  "tone": 0.36500122636501686
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 4.225954055786133,
+  "stoi": 0.998396334003278,
+  "tone": 0.10860856093875368
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.724632978439331,
+  "stoi": 0.9939622085646566,
+  "tone": 0.46477779701997335
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.6097099781036377,
+  "stoi": 0.9931861896940511,
+  "tone": 0.5202627363942562
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.6798059940338135,
+  "stoi": 0.9849828174847793,
+  "tone": 0.6660310459455785
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.623565196990967,
+  "stoi": 0.9900454025445464,
+  "tone": 0.7360229017297549
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.698775291442871,
+  "stoi": 0.9805900508929063,
+  "tone": 0.9281682541954948
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.565563440322876,
+  "stoi": 0.987176440473047,
+  "tone": 0.6219774823336416
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.3603349924087524,
+  "stoi": 0.8293085873318614,
+  "tone": 3.9059021693614233
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.828007698059082,
+  "stoi": 0.8538755553014686,
+  "tone": 4.572148389709639
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.6588430404663086,
+  "stoi": 0.8597080789274295,
+  "tone": 3.6647853469592206
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 1.8637441396713257,
+  "stoi": 0.8599075232699673,
+  "tone": 4.860570446202528
+ },
+ {
+  "clip": "ls_F_237-126133-0002",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.372405767440796,
+  "stoi": 0.816792294769024,
+  "tone": 3.576906611498695
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999957857936,
+  "tone": 0.005629745115525016
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.084171772003174,
+  "stoi": 0.9890643815821883,
+  "tone": 1.2623247798011485
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.308296203613281,
+  "stoi": 0.996668238116697,
+  "tone": 0.42414618086095346
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.22661828994751,
+  "stoi": 0.9978976459651877,
+  "tone": 0.03397103221641887
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.182972431182861,
+  "stoi": 0.9884142728370425,
+  "tone": 1.2413660264092004
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.1664544343948364,
+  "stoi": 0.9128931087884747,
+  "tone": 1.6565522924667238
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 1.8860777616500854,
+  "stoi": 0.9416291989628971,
+  "tone": 0.8538976272166217
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 1.9511436223983765,
+  "stoi": 0.9457088944652445,
+  "tone": 0.3432285197609875
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 1.9524613618850708,
+  "stoi": 0.9468755736039456,
+  "tone": 0.16870510274214862
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.1673911809921265,
+  "stoi": 0.903792621858573,
+  "tone": 2.033182373633698
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 2.0554442405700684,
+  "stoi": 0.9887905405562502,
+  "tone": 0.18231173767101516
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.9206628799438477,
+  "stoi": 0.9796658828005135,
+  "tone": 1.249491947997478
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 3.039665699005127,
+  "stoi": 0.9880622262884584,
+  "tone": 0.41070751454284565
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 3.100186824798584,
+  "stoi": 0.9895431403846083,
+  "tone": 0.11928517190356223
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.9610116481781006,
+  "stoi": 0.9775479510394646,
+  "tone": 1.2600245034584954
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.838090181350708,
+  "stoi": 0.9637240374776072,
+  "tone": 9.96590865972513
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.804612636566162,
+  "stoi": 0.9562492108883743,
+  "tone": 9.696892274230713
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 3.9024641513824463,
+  "stoi": 0.9618953691926142,
+  "tone": 9.383921104093458
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.831456184387207,
+  "stoi": 0.9624823428134215,
+  "tone": 9.95502152744465
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 3.8026909828186035,
+  "stoi": 0.9560210490792554,
+  "tone": 9.7224086935832
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 2.926769495010376,
+  "stoi": 0.9992455148828446,
+  "tone": 0.008982747966573217
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.0231711864471436,
+  "stoi": 0.9919648867883306,
+  "tone": 0.557321443365519
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.016761302947998,
+  "stoi": 0.9980479846042631,
+  "tone": 0.13966953253148162
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.389927387237549,
+  "stoi": 0.9977393971763681,
+  "tone": 0.033873276611556785
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 2.5632412433624268,
+  "stoi": 0.9921821681703169,
+  "tone": 0.5625670122805393
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.1396827697753906,
+  "stoi": 0.9687100535132487,
+  "tone": 0.4588813327447099
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 2.825174331665039,
+  "stoi": 0.9617878190490547,
+  "tone": 1.8841441261122829
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.117628335952759,
+  "stoi": 0.9682706862601198,
+  "tone": 0.649447327092215
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 2.8968541622161865,
+  "stoi": 0.9428182410281937,
+  "tone": 1.434963071399147
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 2.974379301071167,
+  "stoi": 0.9618104227308616,
+  "tone": 1.8579005169013638
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.63193678855896,
+  "stoi": 0.8493826126054503,
+  "tone": 5.953432314420922
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.3174333572387695,
+  "stoi": 0.8999537774869172,
+  "tone": 7.342696660125619
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.1742889881134033,
+  "stoi": 0.8968503043254369,
+  "tone": 6.811971610088979
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.404698133468628,
+  "stoi": 0.9078048726924406,
+  "tone": 7.6120909553328495
+ },
+ {
+  "clip": "ls_M_260-123286-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.510249376296997,
+  "stoi": 0.8350332184742045,
+  "tone": 5.713876512075312
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999956008303,
+  "tone": 0.004268224589353448
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.3949384689331055,
+  "stoi": 0.9882090574909539,
+  "tone": 0.6682035149395418
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.423346042633057,
+  "stoi": 0.9963193445384879,
+  "tone": 0.3621972268653878
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.401561260223389,
+  "stoi": 0.9975965242602598,
+  "tone": 0.062355412471990154
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.445348262786865,
+  "stoi": 0.9884041627507701,
+  "tone": 0.6666289556349285
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.1490262746810913,
+  "stoi": 0.9499228070616208,
+  "tone": 0.33126098302667056
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.054327964782715,
+  "stoi": 0.9438715419103899,
+  "tone": 0.720159505742402
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.1042678356170654,
+  "stoi": 0.9526312097469989,
+  "tone": 0.596119323173029
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.0696985721588135,
+  "stoi": 0.9464533264644834,
+  "tone": 0.20811448151857684
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.1304223537445068,
+  "stoi": 0.9413805898936669,
+  "tone": 0.44847221762349476
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.4667304754257202,
+  "stoi": 0.9781644863369123,
+  "tone": 0.14692581373017313
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.3073272705078125,
+  "stoi": 0.9697505329940859,
+  "tone": 0.6443155323369107
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.3051400184631348,
+  "stoi": 0.9736507032566234,
+  "tone": 0.6259277704020758
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.2679436206817627,
+  "stoi": 0.9784322062972663,
+  "tone": 0.08863911202058558
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.664291262626648,
+  "stoi": 0.9648209715392242,
+  "tone": 0.6948390610502647
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.9635140895843506,
+  "stoi": 0.9652406489064175,
+  "tone": 10.01803305559067
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.953890085220337,
+  "stoi": 0.9480632367094027,
+  "tone": 9.36592158668317
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 3.935753107070923,
+  "stoi": 0.960682276582229,
+  "tone": 9.819578648918704
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.9382331371307373,
+  "stoi": 0.9613507110603589,
+  "tone": 9.910568072356062
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 3.947704315185547,
+  "stoi": 0.9488447900216203,
+  "tone": 9.464166662276986
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 4.228109359741211,
+  "stoi": 0.999818887275115,
+  "tone": 0.005013464022889578
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.09639835357666,
+  "stoi": 0.9724515399168225,
+  "tone": 1.5047559713130727
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 4.272584438323975,
+  "stoi": 0.9974267409216475,
+  "tone": 0.3405418773124988
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 4.038352966308594,
+  "stoi": 0.9952849583154232,
+  "tone": 0.10743730060240332
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.5246787071228027,
+  "stoi": 0.9744098246245649,
+  "tone": 1.5067514553015084
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.6153647899627686,
+  "stoi": 0.9913563533528471,
+  "tone": 0.3791666333275019
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.609926700592041,
+  "stoi": 0.9847118235864699,
+  "tone": 1.399874342356973
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.6148319244384766,
+  "stoi": 0.989263491591925,
+  "tone": 0.6012421106963539
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.6678717136383057,
+  "stoi": 0.9713596090366863,
+  "tone": 0.8247255937876363
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.5444798469543457,
+  "stoi": 0.9837004921308001,
+  "tone": 1.4005562898973523
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.1642061471939087,
+  "stoi": 0.7731895838763244,
+  "tone": 4.150734148803767
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.448269009590149,
+  "stoi": 0.8193797341163469,
+  "tone": 6.75184941741179
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.6111620664596558,
+  "stoi": 0.8387460519546253,
+  "tone": 6.599159512687235
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 1.5168540477752686,
+  "stoi": 0.8370731189127958,
+  "tone": 6.421450076845405
+ },
+ {
+  "clip": "ls_M_672-122797-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.1639161109924316,
+  "stoi": 0.7355877907251296,
+  "tone": 4.0670907326560926
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643884181976318,
+  "stoi": 0.9999999958382191,
+  "tone": 0.005794706893922413
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 3.7893972396850586,
+  "stoi": 0.9864427285510293,
+  "tone": 0.8219112766034028
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.362125396728516,
+  "stoi": 0.9929324848557053,
+  "tone": 0.5798573078631376
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.039320945739746,
+  "stoi": 0.9908620829561772,
+  "tone": 0.056604675059906545
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.34811544418335,
+  "stoi": 0.9934407419857985,
+  "tone": 0.8030479981740766
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.2544583082199097,
+  "stoi": 0.8645988736717128,
+  "tone": 1.7888970431812647
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 1.7397593259811401,
+  "stoi": 0.912965170228331,
+  "tone": 1.1209475033026086
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 1.854640245437622,
+  "stoi": 0.9151911825519197,
+  "tone": 1.024755434666248
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 1.8828188180923462,
+  "stoi": 0.916714035561968,
+  "tone": 0.5099265068104144
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.2396570444107056,
+  "stoi": 0.8574969450485633,
+  "tone": 1.9625929588057955
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 2.3272082805633545,
+  "stoi": 0.9600842652661131,
+  "tone": 0.15241621187711493
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.9854378700256348,
+  "stoi": 0.9646467261022891,
+  "tone": 0.8266524406746049
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.9489715099334717,
+  "stoi": 0.9630971888006786,
+  "tone": 0.6135629204504005
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 3.0579378604888916,
+  "stoi": 0.9690699495799151,
+  "tone": 0.05750769338210699
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 2.494431257247925,
+  "stoi": 0.9540976434228247,
+  "tone": 0.8830865099963208
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.223033428192139,
+  "stoi": 0.9699610411182937,
+  "tone": 10.107025976200989
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.8565027713775635,
+  "stoi": 0.9542201302866562,
+  "tone": 9.363259905950853
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.308848857879639,
+  "stoi": 0.9645912041510544,
+  "tone": 8.640342363125036
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.8851284980773926,
+  "stoi": 0.9590431554216281,
+  "tone": 10.00115237636717
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.209627628326416,
+  "stoi": 0.9625293651268559,
+  "tone": 9.454249869492815
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.6372156143188477,
+  "stoi": 0.9970739945555763,
+  "tone": 0.011212319675723373
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 2.908625602722168,
+  "stoi": 0.9842860144350752,
+  "tone": 0.9483774245894847
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.543893575668335,
+  "stoi": 0.9944009091573127,
+  "tone": 0.03697637905690519
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.4802167415618896,
+  "stoi": 0.9882485013577472,
+  "tone": 0.06692243489522633
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.0590906143188477,
+  "stoi": 0.99082446425762,
+  "tone": 0.8848794334112932
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.743335723876953,
+  "stoi": 0.9884534002090037,
+  "tone": 0.3252041210333054
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.3835866451263428,
+  "stoi": 0.9734861564409509,
+  "tone": 0.5356155631610453
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.6582682132720947,
+  "stoi": 0.9824898321678441,
+  "tone": 0.5838497258655495
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.245309591293335,
+  "stoi": 0.967806145013845,
+  "tone": 1.2132086344139001
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.643778085708618,
+  "stoi": 0.9807227103551278,
+  "tone": 0.5145048828843959
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.6949386596679688,
+  "stoi": 0.7519955011023851,
+  "tone": 4.800733910994204
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.1845009326934814,
+  "stoi": 0.8424349948361263,
+  "tone": 5.717903319178156
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.155817747116089,
+  "stoi": 0.8340449253548818,
+  "tone": 4.916752025614022
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.2927911281585693,
+  "stoi": 0.8493113272278405,
+  "tone": 6.475739663097991
+ },
+ {
+  "clip": "ls_M_908-157963-0005",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.596907138824463,
+  "stoi": 0.7422751472598024,
+  "tone": 4.358203810188314
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.999999995449373,
+  "tone": 0.007123348712152872
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.062104225158691,
+  "stoi": 0.9805655826563695,
+  "tone": 0.5461115832780119
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.127302169799805,
+  "stoi": 0.9837542576699811,
+  "tone": 0.42217111460754
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.092989921569824,
+  "stoi": 0.9900209751640775,
+  "tone": 0.047214647998906005
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.1355438232421875,
+  "stoi": 0.981499885821572,
+  "tone": 0.5582355709889915
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.2403806447982788,
+  "stoi": 0.9466604498152607,
+  "tone": 2.779673645281627
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.311110258102417,
+  "stoi": 0.9380206434847536,
+  "tone": 0.6214661952467107
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.4556825160980225,
+  "stoi": 0.9388113075804974,
+  "tone": 0.6337837725930184
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.3197567462921143,
+  "stoi": 0.9488650189141049,
+  "tone": 0.5195394149347154
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.2440208196640015,
+  "stoi": 0.9233448379848905,
+  "tone": 2.9804057305961327
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 2.3909122943878174,
+  "stoi": 0.9750022674359857,
+  "tone": 0.2015623621349876
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 3.0857720375061035,
+  "stoi": 0.9645921458672535,
+  "tone": 0.5958267020918042
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.8367910385131836,
+  "stoi": 0.9660479036818436,
+  "tone": 0.48215563915891874
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 3.1248795986175537,
+  "stoi": 0.9740733121432599,
+  "tone": 0.09242609564600851
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 2.4661571979522705,
+  "stoi": 0.9597520196697141,
+  "tone": 0.6790724611370003
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.91892409324646,
+  "stoi": 0.9646949849548213,
+  "tone": 10.036736367636596
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.9396145343780518,
+  "stoi": 0.9529855415589639,
+  "tone": 9.88072786927217
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.056903839111328,
+  "stoi": 0.9603362324974826,
+  "tone": 8.740753194618524
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.928391933441162,
+  "stoi": 0.9619977734333207,
+  "tone": 9.952629623974616
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 3.9303319454193115,
+  "stoi": 0.9523495212506152,
+  "tone": 9.97532426624043
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.6526806354522705,
+  "stoi": 0.999794202138095,
+  "tone": 0.04795301352472671
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.35359525680542,
+  "stoi": 0.979158114122673,
+  "tone": 0.9371884089477164
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.6476833820343018,
+  "stoi": 0.9902526706037449,
+  "tone": 0.025578892896103947
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.7119240760803223,
+  "stoi": 0.9896124791401735,
+  "tone": 0.053684304550437725
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.155956983566284,
+  "stoi": 0.9803355975710496,
+  "tone": 0.9710137084355241
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.592801094055176,
+  "stoi": 0.9881635772392813,
+  "tone": 0.3438716039891811
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.4693446159362793,
+  "stoi": 0.9694584623862172,
+  "tone": 0.8370399504974964
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.4229230880737305,
+  "stoi": 0.9735770530826343,
+  "tone": 1.013953252829393
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.5047836303710938,
+  "stoi": 0.9451839985525865,
+  "tone": 1.096818772345956
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.4822800159454346,
+  "stoi": 0.9704236362684002,
+  "tone": 0.8200355514921726
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.753686547279358,
+  "stoi": 0.8228422140759734,
+  "tone": 4.5833295939053045
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.4037091732025146,
+  "stoi": 0.8664067473045162,
+  "tone": 5.93645845476323
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.2766778469085693,
+  "stoi": 0.8667205320398679,
+  "tone": 4.766834132995746
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.4613001346588135,
+  "stoi": 0.8748098242548147,
+  "tone": 5.903379008538948
+ },
+ {
+  "clip": "ls_M_1089-134686-0002",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.6915842294692993,
+  "stoi": 0.8115538512765335,
+  "tone": 4.587492029516413
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999932279294,
+  "tone": 0.008188570236254201
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 3.6964850425720215,
+  "stoi": 0.9430599871039756,
+  "tone": 0.6572204438086374
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.232382297515869,
+  "stoi": 0.9920629100572947,
+  "tone": 0.2916138237640074
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 3.681425094604492,
+  "stoi": 0.9468553548156274,
+  "tone": 0.06961432511099098
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.208549976348877,
+  "stoi": 0.9907058215660569,
+  "tone": 0.6413301170897792
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.2207812070846558,
+  "stoi": 0.7026202558790884,
+  "tone": 1.9768344196281058
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 1.8830255270004272,
+  "stoi": 0.7251068531071555,
+  "tone": 0.492712044903946
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.078549385070801,
+  "stoi": 0.737030713062684,
+  "tone": 0.4541682107785603
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 1.8940067291259766,
+  "stoi": 0.7280648141919569,
+  "tone": 0.5051159101882929
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.2295509576797485,
+  "stoi": 0.6939239807736091,
+  "tone": 2.1531696734361514
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.8277536630630493,
+  "stoi": 0.9241957914431755,
+  "tone": 0.4121797258439257
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.5712974071502686,
+  "stoi": 0.8663927086883462,
+  "tone": 0.6923142444874296
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.7671852111816406,
+  "stoi": 0.8992471281043318,
+  "tone": 0.33821481498637396
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.6089062690734863,
+  "stoi": 0.8701351453760158,
+  "tone": 0.10160940517253694
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.8066556453704834,
+  "stoi": 0.9183490878567053,
+  "tone": 0.9235134152889235
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.7121176719665527,
+  "stoi": 0.9573060114352802,
+  "tone": 10.011920411346923
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.184731960296631,
+  "stoi": 0.8895050186834952,
+  "tone": 10.031183647555402
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 3.8672449588775635,
+  "stoi": 0.9559519537382426,
+  "tone": 8.618774679426407
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.1293530464172363,
+  "stoi": 0.8934929238935895,
+  "tone": 9.913688261195217
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 3.6854491233825684,
+  "stoi": 0.9480965810846649,
+  "tone": 10.138043316690503
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.1676852703094482,
+  "stoi": 0.9608923040547406,
+  "tone": 0.011399594348969878
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 2.964174270629883,
+  "stoi": 0.9238060593863575,
+  "tone": 0.48184368748893885
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.1000945568084717,
+  "stoi": 0.954107459243209,
+  "tone": 0.06141548223601055
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.25388240814209,
+  "stoi": 0.9316834598310657,
+  "tone": 0.0675433450867106
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 2.8512051105499268,
+  "stoi": 0.9481096007501807,
+  "tone": 0.4886429302428985
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.5459794998168945,
+  "stoi": 0.9812191617591555,
+  "tone": 0.4706508713416666
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 2.7681972980499268,
+  "stoi": 0.9153374888405199,
+  "tone": 0.8591143393823756
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.429257869720459,
+  "stoi": 0.9739252939398096,
+  "tone": 0.6134007897468029
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 2.8785300254821777,
+  "stoi": 0.9014214291831804,
+  "tone": 1.7521694928513405
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.422039270401001,
+  "stoi": 0.9694886275814811,
+  "tone": 0.8696526287477712
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.5494582653045654,
+  "stoi": 0.6740897864688239,
+  "tone": 5.9136956123110185
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.2047107219696045,
+  "stoi": 0.7162698775803696,
+  "tone": 7.430208741313598
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.0320560932159424,
+  "stoi": 0.715393378008708,
+  "tone": 5.9214136709903435
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.271909713745117,
+  "stoi": 0.7229746133361115,
+  "tone": 7.359670791568316
+ },
+ {
+  "clip": "ls_M_1188-133604-0001",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.5667457580566406,
+  "stoi": 0.6675952431963732,
+  "tone": 6.033371707515017
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999958971831,
+  "tone": 0.0052182117598766654
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 3.8327367305755615,
+  "stoi": 0.9936231267748364,
+  "tone": 0.5403047774897421
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.116457462310791,
+  "stoi": 0.9959505793209531,
+  "tone": 0.6563305154020485
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 3.8450090885162354,
+  "stoi": 0.9961144454726882,
+  "tone": 0.28001609064896016
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.161446571350098,
+  "stoi": 0.9962719607546539,
+  "tone": 0.43666024580298035
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 2.0172171592712402,
+  "stoi": 0.967216956106413,
+  "tone": 0.30519929569551607
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.9527957439422607,
+  "stoi": 0.9649746688705496,
+  "tone": 0.5802092944218286
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.9362056255340576,
+  "stoi": 0.9742095660951539,
+  "tone": 0.7436560406088518
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 3.0356969833374023,
+  "stoi": 0.971335493745115,
+  "tone": 0.340104071400387
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.9442241191864014,
+  "stoi": 0.9584484290908257,
+  "tone": 0.6037106546700015
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.839817762374878,
+  "stoi": 0.9733256514459788,
+  "tone": 0.30316208468841466
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.5964601039886475,
+  "stoi": 0.9765213189982052,
+  "tone": 0.5011820899671035
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.4968791007995605,
+  "stoi": 0.9785291443037114,
+  "tone": 0.73280160290301
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.5875771045684814,
+  "stoi": 0.9789226014856345,
+  "tone": 0.21313040412679582
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 2.1479506492614746,
+  "stoi": 0.9699279251331087,
+  "tone": 0.6017536647933501
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.391510963439941,
+  "stoi": 0.9800966034120094,
+  "tone": 9.76875352100184
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.6398308277130127,
+  "stoi": 0.9689452877650555,
+  "tone": 9.201168195626678
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.432478427886963,
+  "stoi": 0.9753107374603001,
+  "tone": 8.925676708767453
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.667936086654663,
+  "stoi": 0.972708917071534,
+  "tone": 9.383978792857906
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.391568660736084,
+  "stoi": 0.9750144712403387,
+  "tone": 9.613895262295861
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 4.617345333099365,
+  "stoi": 0.9998370782310372,
+  "tone": 0.005837637189959111
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.0856728553771973,
+  "stoi": 0.9881073387308776,
+  "tone": 1.3514459820560556
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 4.118826866149902,
+  "stoi": 0.9974768480099582,
+  "tone": 0.5248758814372382
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.753457546234131,
+  "stoi": 0.9952902424967693,
+  "tone": 0.18694638161834318
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.6217446327209473,
+  "stoi": 0.9911584329641834,
+  "tone": 1.3066463299019944
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.8786189556121826,
+  "stoi": 0.9882089739965791,
+  "tone": 0.5122029905925226
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.3978517055511475,
+  "stoi": 0.9758278474531318,
+  "tone": 0.94001818457941
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.8019394874572754,
+  "stoi": 0.9827237526704186,
+  "tone": 0.929510507382417
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.246016025543213,
+  "stoi": 0.9654013797384998,
+  "tone": 1.131687991611511
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.675705909729004,
+  "stoi": 0.9798093173031582,
+  "tone": 1.0574759625749823
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.5226716995239258,
+  "stoi": 0.8043701092179135,
+  "tone": 3.4860262235348554
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.9378643035888672,
+  "stoi": 0.8581204446354381,
+  "tone": 5.05317657356716
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.072544813156128,
+  "stoi": 0.8648107441071505,
+  "tone": 4.6910679590364515
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.025127410888672,
+  "stoi": 0.8620254557043697,
+  "tone": 4.8335948053814555
+ },
+ {
+  "clip": "ls_F_1221-135766-0002",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.5228766202926636,
+  "stoi": 0.7949542150658458,
+  "tone": 3.7610125500755327
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999946097885,
+  "tone": 0.004265097895732989
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.480200290679932,
+  "stoi": 0.9926118559435624,
+  "tone": 0.522188621414364
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.496377944946289,
+  "stoi": 0.9959342595340188,
+  "tone": 0.604946062325726
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.486003398895264,
+  "stoi": 0.9994521212765394,
+  "tone": 0.02121156194147981
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.493247032165527,
+  "stoi": 0.9927469803543547,
+  "tone": 0.5215565955190498
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.1184710264205933,
+  "stoi": 0.8743751871140103,
+  "tone": 2.562526730289551
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.0056562423706055,
+  "stoi": 0.9026640255848614,
+  "tone": 0.5577275622988253
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 1.9819965362548828,
+  "stoi": 0.9082073229925137,
+  "tone": 0.5992676046678527
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.041752576828003,
+  "stoi": 0.910128470624294,
+  "tone": 0.5853779978762831
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.120436429977417,
+  "stoi": 0.8609852315915271,
+  "tone": 2.7850251132837833
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.8894033432006836,
+  "stoi": 0.979457992065809,
+  "tone": 0.13356156990135146
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.8974790573120117,
+  "stoi": 0.9800639432578011,
+  "tone": 0.6069115017704575
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 3.033632755279541,
+  "stoi": 0.9821576593350438,
+  "tone": 0.7108863520765552
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.924494743347168,
+  "stoi": 0.985294323858983,
+  "tone": 0.08603786757627832
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 2.001011848449707,
+  "stoi": 0.9737745479865715,
+  "tone": 0.5843588039352616
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.3642072677612305,
+  "stoi": 0.9645745664797407,
+  "tone": 9.719743543599025
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 4.388548851013184,
+  "stoi": 0.9566887463346847,
+  "tone": 9.26188411634817
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.478091239929199,
+  "stoi": 0.967196642114918,
+  "tone": 8.467662647578386
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 4.353986740112305,
+  "stoi": 0.9630744624488384,
+  "tone": 9.67859754954144
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.403876304626465,
+  "stoi": 0.9584369839434009,
+  "tone": 9.296695110730163
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.2489871978759766,
+  "stoi": 0.9973358471145066,
+  "tone": 0.021369670445657678
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.370091438293457,
+  "stoi": 0.9906501441672624,
+  "tone": 0.5449630967570331
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.4555044174194336,
+  "stoi": 0.9971749796158609,
+  "tone": 0.5036035787102505
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.608452320098877,
+  "stoi": 0.9969578143205124,
+  "tone": 0.03701482857819411
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.0588533878326416,
+  "stoi": 0.9904708890034101,
+  "tone": 0.571218340915852
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 2.6911237239837646,
+  "stoi": 0.9438639472505377,
+  "tone": 0.8812390421294908
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 2.6775481700897217,
+  "stoi": 0.9394014737799128,
+  "tone": 1.0818518308821572
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 2.6487619876861572,
+  "stoi": 0.9422744408435478,
+  "tone": 1.1099201908251866
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 2.705662488937378,
+  "stoi": 0.9349397946308009,
+  "tone": 1.5121214627298007
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 2.6637070178985596,
+  "stoi": 0.9393185718099601,
+  "tone": 1.084767660042383
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.299222707748413,
+  "stoi": 0.7975793866745771,
+  "tone": 4.38415778503191
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.8883981704711914,
+  "stoi": 0.8271839668867058,
+  "tone": 4.9190293537357785
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.783884048461914,
+  "stoi": 0.8343321642940629,
+  "tone": 4.2819139280411935
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 1.984999179840088,
+  "stoi": 0.8343004311757225,
+  "tone": 5.374208203856715
+ },
+ {
+  "clip": "ls_F_1284-1180-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.2958743572235107,
+  "stoi": 0.7817704422559417,
+  "tone": 4.2878515899285565
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999960117665,
+  "tone": 0.00441053851612515
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.080584526062012,
+  "stoi": 0.9953588710649955,
+  "tone": 0.3984224647401319
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.207468509674072,
+  "stoi": 0.9962133699381706,
+  "tone": 0.7725282676621208
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.098304271697998,
+  "stoi": 0.9983462816262223,
+  "tone": 0.059246712019924215
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.12098503112793,
+  "stoi": 0.9955947872441943,
+  "tone": 0.39460513249864504
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.0785378217697144,
+  "stoi": 0.9233814914741231,
+  "tone": 0.7276120458114741
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 1.92830491065979,
+  "stoi": 0.9368361108191604,
+  "tone": 0.28906203602989045
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 1.9872915744781494,
+  "stoi": 0.9383884239463153,
+  "tone": 0.6394692689381019
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 1.9577734470367432,
+  "stoi": 0.9396372446233179,
+  "tone": 0.22369595874660123
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.0870805978775024,
+  "stoi": 0.9166836462617954,
+  "tone": 0.9757045052380696
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.58530592918396,
+  "stoi": 0.9939394873715802,
+  "tone": 0.06829757187700736
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.687765121459961,
+  "stoi": 0.9908877377919599,
+  "tone": 0.40910444436662513
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.8891727924346924,
+  "stoi": 0.99145658396011,
+  "tone": 0.7898521070824466
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.6934518814086914,
+  "stoi": 0.9936893178616254,
+  "tone": 0.111990954553442
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.7992597818374634,
+  "stoi": 0.9897680551350007,
+  "tone": 0.3725815205820082
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.110887289047241,
+  "stoi": 0.9620212689953893,
+  "tone": 10.230033730826726
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.238158702850342,
+  "stoi": 0.9557335188123063,
+  "tone": 9.523129189779322
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 3.4004061222076416,
+  "stoi": 0.9633611662440963,
+  "tone": 8.277881718532093
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.100813865661621,
+  "stoi": 0.9611889518045493,
+  "tone": 10.187036215466572
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 3.2207794189453125,
+  "stoi": 0.9554561662032797,
+  "tone": 9.571012983096892
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.408618688583374,
+  "stoi": 0.9996637619481827,
+  "tone": 0.0045347102726533235
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.3009932041168213,
+  "stoi": 0.991405495064208,
+  "tone": 0.6587826729711411
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.5369625091552734,
+  "stoi": 0.9980768651472545,
+  "tone": 0.9155017074568457
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.5417959690093994,
+  "stoi": 0.9979703691492884,
+  "tone": 0.05955285787396905
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.1391711235046387,
+  "stoi": 0.9916810067912476,
+  "tone": 0.6481095407861603
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 2.9334516525268555,
+  "stoi": 0.9656285010749112,
+  "tone": 0.43559483753071526
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 2.7605855464935303,
+  "stoi": 0.9582992636288479,
+  "tone": 0.5426103028469618
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 2.7918834686279297,
+  "stoi": 0.9620835108057377,
+  "tone": 0.8118969889120792
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 2.6862566471099854,
+  "stoi": 0.9374516704938708,
+  "tone": 1.5859137700130965
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 2.7652907371520996,
+  "stoi": 0.9582566456059773,
+  "tone": 0.5434937470446712
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.399802327156067,
+  "stoi": 0.8756099385129849,
+  "tone": 7.184819202953154
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.130985736846924,
+  "stoi": 0.9047717518129209,
+  "tone": 7.5489414630759075
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.1467792987823486,
+  "stoi": 0.9106568543094401,
+  "tone": 6.575152177807746
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.1900243759155273,
+  "stoi": 0.9104736844090843,
+  "tone": 8.279970108715471
+ },
+ {
+  "clip": "ls_M_1320-122612-0001",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.365177869796753,
+  "stoi": 0.8655368870666609,
+  "tone": 6.834844974406662
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643886566162109,
+  "stoi": 0.9999999940938732,
+  "tone": 0.004479048044863592
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.388885974884033,
+  "stoi": 0.9932365124960707,
+  "tone": 1.4597479872723633
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.4645161628723145,
+  "stoi": 0.9925325805860512,
+  "tone": 1.4915979407028166
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.499862194061279,
+  "stoi": 0.996543390422123,
+  "tone": 0.1595399503499127
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.398560047149658,
+  "stoi": 0.9953255691288895,
+  "tone": 1.5234269896566686
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.429512858390808,
+  "stoi": 0.9585664832902624,
+  "tone": 0.7347211558332931
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.503222703933716,
+  "stoi": 0.9530950684050156,
+  "tone": 1.5526660703862578
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.524815559387207,
+  "stoi": 0.956235444517501,
+  "tone": 1.7284282736469914
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.690462112426758,
+  "stoi": 0.9591723984422167,
+  "tone": 0.2933676899238983
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.3515206575393677,
+  "stoi": 0.9510428391873218,
+  "tone": 1.8358865657154426
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.7705514430999756,
+  "stoi": 0.9324010819004888,
+  "tone": 1.1447633419325496
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.5157999992370605,
+  "stoi": 0.9506582523598182,
+  "tone": 2.0001176810011234
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.5081965923309326,
+  "stoi": 0.9459137003561161,
+  "tone": 2.1095352643952214
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.6889166831970215,
+  "stoi": 0.9540071547318633,
+  "tone": 0.8074525293981026
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.7512798309326172,
+  "stoi": 0.9274493714710418,
+  "tone": 2.1288401223552875
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.525535583496094,
+  "stoi": 0.9729629832707772,
+  "tone": 9.847229246237724
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 4.492969512939453,
+  "stoi": 0.9696317360131551,
+  "tone": 8.047875048754728
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.520619869232178,
+  "stoi": 0.9714414612675222,
+  "tone": 7.053836978056751
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 4.510667324066162,
+  "stoi": 0.9707751186642696,
+  "tone": 9.135622255651862
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.497060298919678,
+  "stoi": 0.9699468623390851,
+  "tone": 8.134895005884154
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 4.501774787902832,
+  "stoi": 0.9996244536785719,
+  "tone": 0.008798130495491484
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 4.185572624206543,
+  "stoi": 0.9867810189498414,
+  "tone": 1.0835570855328396
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 4.486839294433594,
+  "stoi": 0.9971454525931949,
+  "tone": 1.098071212070951
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 4.4355292320251465,
+  "stoi": 0.9956075811023412,
+  "tone": 0.19469584934188255
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 4.183950901031494,
+  "stoi": 0.9889684510661848,
+  "tone": 1.164610584767043
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 4.126323223114014,
+  "stoi": 0.9976086653144294,
+  "tone": 0.1945604869730874
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 4.037491798400879,
+  "stoi": 0.9890672708103784,
+  "tone": 1.2303466280005146
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 4.140510559082031,
+  "stoi": 0.9920473724522574,
+  "tone": 1.3886633797843133
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 4.133296012878418,
+  "stoi": 0.9915880636674836,
+  "tone": 0.5867088129115289
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 4.04963493347168,
+  "stoi": 0.9912920430161372,
+  "tone": 1.3122167029731766
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.3311727046966553,
+  "stoi": 0.7866088703324602,
+  "tone": 3.6776747937017467
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.6684458255767822,
+  "stoi": 0.8352634645495529,
+  "tone": 3.793061809163432
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.6661986112594604,
+  "stoi": 0.8307959280038004,
+  "tone": 3.2062065251669787
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 1.869397759437561,
+  "stoi": 0.8388403955974104,
+  "tone": 3.9935123222083195
+ },
+ {
+  "clip": "ls_F_1580-141083-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.24849534034729,
+  "stoi": 0.7838708298141288,
+  "tone": 3.9915440788520504
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999939083107,
+  "tone": 0.004398844099261921
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.414707660675049,
+  "stoi": 0.9961946010894946,
+  "tone": 0.9875767474771899
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.501310348510742,
+  "stoi": 0.9968879577699616,
+  "tone": 1.7658877226849414
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.4160990715026855,
+  "stoi": 0.9992868920816161,
+  "tone": 0.035373401561307735
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.498263359069824,
+  "stoi": 0.9964115507299119,
+  "tone": 0.9819696368885652
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.1066482067108154,
+  "stoi": 0.8153185529889669,
+  "tone": 2.9155884907491543
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.143406629562378,
+  "stoi": 0.8918840484431321,
+  "tone": 1.023425755931883
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.151594400405884,
+  "stoi": 0.8899313016105477,
+  "tone": 1.534344566679111
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.264622926712036,
+  "stoi": 0.8967332206716186,
+  "tone": 0.5253704718910224
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.1037414073944092,
+  "stoi": 0.8083127102249488,
+  "tone": 3.645015890838538
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.654991865158081,
+  "stoi": 0.9938567931884008,
+  "tone": 0.02789097166865615
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.4757535457611084,
+  "stoi": 0.9912574887370221,
+  "tone": 1.0353375239221458
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 3.0525166988372803,
+  "stoi": 0.9910254696139481,
+  "tone": 1.8175814873588818
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.520984411239624,
+  "stoi": 0.9942262110970671,
+  "tone": 0.08859858508755557
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.895161747932434,
+  "stoi": 0.9909423202691501,
+  "tone": 0.9639895452903519
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.891709327697754,
+  "stoi": 0.957154014156493,
+  "tone": 9.843544129660835
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 4.033250331878662,
+  "stoi": 0.9550149326929874,
+  "tone": 9.517610747254926
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.133035659790039,
+  "stoi": 0.9579492086083727,
+  "tone": 9.436148560392091
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.8943920135498047,
+  "stoi": 0.9571044477925793,
+  "tone": 9.7985762230808
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.043226718902588,
+  "stoi": 0.9545043911155554,
+  "tone": 9.562729822199207
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 4.247656345367432,
+  "stoi": 0.9988997916542333,
+  "tone": 0.029796090358714937
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 4.023048400878906,
+  "stoi": 0.9941813063336964,
+  "tone": 0.9536140259445618
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 4.321648120880127,
+  "stoi": 0.9981326427011085,
+  "tone": 1.666466875248084
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 4.235876560211182,
+  "stoi": 0.9981047887087148,
+  "tone": 0.04013257171019033
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.8075828552246094,
+  "stoi": 0.9944701745971483,
+  "tone": 0.9577656341879413
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.150334119796753,
+  "stoi": 0.9548289967322193,
+  "tone": 0.4757911479800357
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 2.8654587268829346,
+  "stoi": 0.9528752912706887,
+  "tone": 1.3122152588588547
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.0208864212036133,
+  "stoi": 0.9526813483185271,
+  "tone": 1.8850717261497811
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 2.817652702331543,
+  "stoi": 0.9414883365176374,
+  "tone": 0.8855626063083029
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 2.9145262241363525,
+  "stoi": 0.9532671724984404,
+  "tone": 1.3318776078819465
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.369368076324463,
+  "stoi": 0.8452530458833293,
+  "tone": 7.157007577888379
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.0164947509765625,
+  "stoi": 0.8795880354120997,
+  "tone": 7.704874401970187
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.9959043264389038,
+  "stoi": 0.8815182743014629,
+  "tone": 7.576949490678611
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.0683231353759766,
+  "stoi": 0.8833176183209248,
+  "tone": 7.900179604004715
+ },
+ {
+  "clip": "ls_F_1995-1826-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.3144396543502808,
+  "stoi": 0.8367121529930247,
+  "tone": 7.0173314200969275
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.999999996979752,
+  "tone": 0.005703878702564996
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 3.874267339706421,
+  "stoi": 0.9871741802838226,
+  "tone": 0.8172902173663696
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.0476861000061035,
+  "stoi": 0.9898478882778075,
+  "tone": 0.8617177942554548
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 3.9942445755004883,
+  "stoi": 0.9961481542827328,
+  "tone": 0.2423641460259106
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.0016865730285645,
+  "stoi": 0.9890654819694568,
+  "tone": 0.706997701538124
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.1229805946350098,
+  "stoi": 0.8813279277326711,
+  "tone": 1.0261037310122088
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 1.8513524532318115,
+  "stoi": 0.9139981018177038,
+  "tone": 0.7713837283898258
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 1.921063780784607,
+  "stoi": 0.9219059843515527,
+  "tone": 1.0493271121856347
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 1.9378609657287598,
+  "stoi": 0.9239561799311613,
+  "tone": 0.6692855069908994
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.1225734949111938,
+  "stoi": 0.8643446393998732,
+  "tone": 1.25323501319517
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.4528971910476685,
+  "stoi": 0.9736200208171731,
+  "tone": 0.17246276412164838
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.1196751594543457,
+  "stoi": 0.9618876286425396,
+  "tone": 1.0857501683471655
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.1367709636688232,
+  "stoi": 0.9644071718973888,
+  "tone": 1.1469198279712056
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.2419967651367188,
+  "stoi": 0.9728465675886852,
+  "tone": 0.619448382939257
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.5336949825286865,
+  "stoi": 0.9629291291315246,
+  "tone": 0.7655599507518467
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.086236476898193,
+  "stoi": 0.9721726083484563,
+  "tone": 9.932321127329887
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.897292375564575,
+  "stoi": 0.9532302764871706,
+  "tone": 8.717655802767021
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.041415214538574,
+  "stoi": 0.9625286775812077,
+  "tone": 7.931878714723698
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.9155166149139404,
+  "stoi": 0.9702784466627321,
+  "tone": 9.887746326994952
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.000847339630127,
+  "stoi": 0.954124234409596,
+  "tone": 8.71865374739172
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.235764265060425,
+  "stoi": 0.9928028186695482,
+  "tone": 0.007288640994173947
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 2.937317132949829,
+  "stoi": 0.9814048546138434,
+  "tone": 0.9443876970705448
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.265062093734741,
+  "stoi": 0.9910992490471484,
+  "tone": 0.5493335979834773
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.2561981678009033,
+  "stoi": 0.989567104568543,
+  "tone": 0.1569404359614346
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 2.7938506603240967,
+  "stoi": 0.9830339577462206,
+  "tone": 0.8370238213505432
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 4.427661418914795,
+  "stoi": 0.9980537857387933,
+  "tone": 0.41086661904916333
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.7531933784484863,
+  "stoi": 0.9824897877499869,
+  "tone": 0.7957609919887977
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 4.019683361053467,
+  "stoi": 0.991076188986018,
+  "tone": 0.862338418728948
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.8372559547424316,
+  "stoi": 0.9838393818432833,
+  "tone": 0.8627034961408341
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.9758174419403076,
+  "stoi": 0.9891071691267235,
+  "tone": 0.6628374099153385
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.3927605152130127,
+  "stoi": 0.7878190370618655,
+  "tone": 5.013979455135395
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.7517226934432983,
+  "stoi": 0.8252450578130222,
+  "tone": 6.731264716618802
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.6780811548233032,
+  "stoi": 0.833857113730415,
+  "tone": 5.3487250285447105
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 1.8531718254089355,
+  "stoi": 0.8457846969109537,
+  "tone": 7.023341483454207
+ },
+ {
+  "clip": "ls_F_2094-142345-0001",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.3976390361785889,
+  "stoi": 0.7590335657675619,
+  "tone": 4.766881217381332
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999958952879,
+  "tone": 0.004534092578372413
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 3.9430038928985596,
+  "stoi": 0.9906959230126485,
+  "tone": 0.5052465603874974
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.033362865447998,
+  "stoi": 0.9950183507731633,
+  "tone": 0.570896008073427
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 3.9743382930755615,
+  "stoi": 0.997869417511969,
+  "tone": 0.04495341768678903
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 3.9830284118652344,
+  "stoi": 0.991005778775826,
+  "tone": 0.490324838270443
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.1040011644363403,
+  "stoi": 0.9551763698697084,
+  "tone": 1.9787263957681454
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 1.7991726398468018,
+  "stoi": 0.9591950963894472,
+  "tone": 0.7246025219965269
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 1.8519256114959717,
+  "stoi": 0.963024037044474,
+  "tone": 0.5087328302432179
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 1.8954973220825195,
+  "stoi": 0.964943363250184,
+  "tone": 0.45265853693098596
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.1041659116744995,
+  "stoi": 0.9453154812335599,
+  "tone": 2.1477629547725012
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.709145426750183,
+  "stoi": 0.9942393078752455,
+  "tone": 0.05225375419150938
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.337878704071045,
+  "stoi": 0.9846561453889413,
+  "tone": 0.5576406002848064
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.5123562812805176,
+  "stoi": 0.988645360071339,
+  "tone": 0.6702984805450818
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.4169063568115234,
+  "stoi": 0.9916499100158713,
+  "tone": 0.11165843849700804
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.843309998512268,
+  "stoi": 0.9855649916345548,
+  "tone": 0.45239210054458057
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.3377134799957275,
+  "stoi": 0.9612609232260901,
+  "tone": 10.213736745177584
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.3893685340881348,
+  "stoi": 0.9521739588342198,
+  "tone": 10.076708179524864
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 3.4524853229522705,
+  "stoi": 0.9614106587929843,
+  "tone": 9.067340518952385
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.330488920211792,
+  "stoi": 0.9589603058185714,
+  "tone": 10.172666995523956
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 3.384626865386963,
+  "stoi": 0.9519686463862239,
+  "tone": 10.13456233005294
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.1594231128692627,
+  "stoi": 0.9996670814798152,
+  "tone": 0.01947851054794785
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 2.7629482746124268,
+  "stoi": 0.9894044302633553,
+  "tone": 0.3739515595993797
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.1095688343048096,
+  "stoi": 0.9978804727163492,
+  "tone": 0.4353347849206071
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.34047532081604,
+  "stoi": 0.9974790810453237,
+  "tone": 0.04384358520343826
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 2.418107748031616,
+  "stoi": 0.9895831149269009,
+  "tone": 0.36042082947886317
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.176772117614746,
+  "stoi": 0.9795957608596345,
+  "tone": 0.4257570439611054
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 2.9880566596984863,
+  "stoi": 0.9707046387608007,
+  "tone": 0.49077777521045046
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.0266928672790527,
+  "stoi": 0.9750252451719883,
+  "tone": 0.7602397914513632
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.012012243270874,
+  "stoi": 0.9561191476079448,
+  "tone": 1.0309610738246384
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 2.9899723529815674,
+  "stoi": 0.9712529724460036,
+  "tone": 0.4652980880748834
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.450559377670288,
+  "stoi": 0.8845232668052571,
+  "tone": 6.70350576045319
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.9557313919067383,
+  "stoi": 0.905846994408249,
+  "tone": 7.758338444353171
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.8942553997039795,
+  "stoi": 0.9122011076315352,
+  "tone": 6.992689149125474
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.0015690326690674,
+  "stoi": 0.9148088247735695,
+  "tone": 8.043151974944683
+ },
+ {
+  "clip": "ls_M_2300-131720-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.442389726638794,
+  "stoi": 0.870603806181074,
+  "tone": 6.433399968574349
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643887042999268,
+  "stoi": 0.9999999952110333,
+  "tone": 0.005344753905289521
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.357208251953125,
+  "stoi": 0.9937776020980084,
+  "tone": 0.5166190286562949
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.402246952056885,
+  "stoi": 0.9952650441388043,
+  "tone": 0.5136506198528955
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.354173183441162,
+  "stoi": 0.9981636757141855,
+  "tone": 0.042875020262806
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.404638290405273,
+  "stoi": 0.9941091115776844,
+  "tone": 0.5124492762539342
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.1966756582260132,
+  "stoi": 0.8394993722544236,
+  "tone": 1.8453619467662703
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.130990505218506,
+  "stoi": 0.8720000127418226,
+  "tone": 0.5434429492479637
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.291372060775757,
+  "stoi": 0.8737603001579739,
+  "tone": 0.6029899504921544
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.2579660415649414,
+  "stoi": 0.874750951615453,
+  "tone": 0.3597881033779231
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.1834003925323486,
+  "stoi": 0.8341742339310928,
+  "tone": 2.0678652513178104
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.7473304271697998,
+  "stoi": 0.9756334639971742,
+  "tone": 0.12111217911894635
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.6492297649383545,
+  "stoi": 0.9679727366162368,
+  "tone": 0.5162391640574344
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.845447301864624,
+  "stoi": 0.9718098019517395,
+  "tone": 0.47839851064698835
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.750453233718872,
+  "stoi": 0.9722583135383108,
+  "tone": 0.07105727914104303
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.9187219142913818,
+  "stoi": 0.9716915773223123,
+  "tone": 0.5469902749616635
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.979118585586548,
+  "stoi": 0.9668651978335633,
+  "tone": 9.958615320168299
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.8896002769470215,
+  "stoi": 0.9601762449764023,
+  "tone": 9.554896877220106
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.1745686531066895,
+  "stoi": 0.9684951315483883,
+  "tone": 8.580030819480935
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.8612523078918457,
+  "stoi": 0.9646197554523814,
+  "tone": 9.87312880904809
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.023630142211914,
+  "stoi": 0.960361922413035,
+  "tone": 9.649877405327608
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.5822770595550537,
+  "stoi": 0.9815451382894971,
+  "tone": 0.0073268855994332365
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.4733052253723145,
+  "stoi": 0.9767152022017586,
+  "tone": 0.5539899610175204
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.911231279373169,
+  "stoi": 0.9840575920071246,
+  "tone": 0.15084688337475902
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.9015891551971436,
+  "stoi": 0.9835324953108348,
+  "tone": 0.05087273957784354
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.376314163208008,
+  "stoi": 0.9735498540886287,
+  "tone": 0.573847410262759
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.529266357421875,
+  "stoi": 0.982011442860747,
+  "tone": 0.4221638403237659
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.5088460445404053,
+  "stoi": 0.9767799774947098,
+  "tone": 0.7398215903572137
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.517085313796997,
+  "stoi": 0.9796574636577338,
+  "tone": 0.7187192464431268
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.386662483215332,
+  "stoi": 0.9719780718806608,
+  "tone": 1.309788399581146
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.483736753463745,
+  "stoi": 0.9778691183426159,
+  "tone": 0.7452999654070938
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.489386796951294,
+  "stoi": 0.7812209707399368,
+  "tone": 5.659676337747711
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.1844265460968018,
+  "stoi": 0.8211806744932845,
+  "tone": 7.011710124350653
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.1156861782073975,
+  "stoi": 0.8245737627483056,
+  "tone": 6.005788871777126
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.32926607131958,
+  "stoi": 0.8261726689913987,
+  "tone": 7.2978268977526675
+ },
+ {
+  "clip": "ls_M_2830-3979-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.4237045049667358,
+  "stoi": 0.768254871441961,
+  "tone": 5.313166640104641
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.64388370513916,
+  "stoi": 0.9999999947941209,
+  "tone": 0.005104389663081971
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 3.695408821105957,
+  "stoi": 0.9739951951326298,
+  "tone": 0.9188389880414864
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.473328590393066,
+  "stoi": 0.9894554854409774,
+  "tone": 1.0033071898963972
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 3.699150800704956,
+  "stoi": 0.9838337553429403,
+  "tone": 0.06098822442085508
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.510818958282471,
+  "stoi": 0.9886102997407998,
+  "tone": 0.8754995787112563
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.5183684825897217,
+  "stoi": 0.9269395595019305,
+  "tone": 0.6657585599051808
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.2904183864593506,
+  "stoi": 0.924182992377808,
+  "tone": 0.7999100105357719
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.459447145462036,
+  "stoi": 0.9350036465919193,
+  "tone": 1.2090397539405444
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.3754496574401855,
+  "stoi": 0.9321924526844135,
+  "tone": 0.5447889263300871
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.496853232383728,
+  "stoi": 0.9131891260287881,
+  "tone": 0.9416139991840937
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.7896332740783691,
+  "stoi": 0.946541916565111,
+  "tone": 0.4646631374048707
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.3472018241882324,
+  "stoi": 0.934886278343657,
+  "tone": 0.8721731153719732
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.3363914489746094,
+  "stoi": 0.9475099977364217,
+  "tone": 0.9034817021434406
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.437969923019409,
+  "stoi": 0.9436267746243504,
+  "tone": 0.2644094375669377
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.7143172025680542,
+  "stoi": 0.9358316493698758,
+  "tone": 0.9990742399140535
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.450514316558838,
+  "stoi": 0.9705053281357545,
+  "tone": 9.753919369942679
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.6427037715911865,
+  "stoi": 0.9446228457456808,
+  "tone": 9.293817613764382
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.492095947265625,
+  "stoi": 0.9677878838810205,
+  "tone": 8.01798951691928
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.566979169845581,
+  "stoi": 0.9540954215951373,
+  "tone": 9.615142194429634
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.456122398376465,
+  "stoi": 0.9599231562844334,
+  "tone": 9.438233838471294
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 4.44621467590332,
+  "stoi": 0.9987202371020254,
+  "tone": 0.00689927870153342
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.690131425857544,
+  "stoi": 0.9786357737473785,
+  "tone": 0.5471481358610745
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 4.334303855895996,
+  "stoi": 0.9941799340878611,
+  "tone": 0.6500493025939247
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.925506591796875,
+  "stoi": 0.9850476347152928,
+  "tone": 0.06361068492183285
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 4.116565227508545,
+  "stoi": 0.9904635990892124,
+  "tone": 0.5028186401428548
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 4.018939971923828,
+  "stoi": 0.9922749112819407,
+  "tone": 0.493250689021572
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.2710139751434326,
+  "stoi": 0.9675283834164426,
+  "tone": 1.0602007924667258
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 4.069039821624756,
+  "stoi": 0.9823570430629874,
+  "tone": 1.0903271611213918
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.342999219894409,
+  "stoi": 0.969578496398385,
+  "tone": 0.9337540070677287
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 4.036131381988525,
+  "stoi": 0.9817819845801018,
+  "tone": 1.0162709544217705
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.4972891807556152,
+  "stoi": 0.774637302855347,
+  "tone": 2.910413850691927
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.893073558807373,
+  "stoi": 0.8312068124273133,
+  "tone": 4.330046243233426
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.8064448833465576,
+  "stoi": 0.8324829816945052,
+  "tone": 2.9525919207473232
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 1.967165470123291,
+  "stoi": 0.8418564184643001,
+  "tone": 4.415770933416119
+ },
+ {
+  "clip": "ls_F_2961-960-0001",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.4273000955581665,
+  "stoi": 0.7488515021703663,
+  "tone": 2.99789937712135
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643888473510742,
+  "stoi": 0.9999999955683234,
+  "tone": 0.0058004233200633516
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.419006824493408,
+  "stoi": 0.9958407317094442,
+  "tone": 0.3728830093798668
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.514931678771973,
+  "stoi": 0.998318295195844,
+  "tone": 0.5533437592155452
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.440922260284424,
+  "stoi": 0.9993226869911334,
+  "tone": 0.043380419391551094
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.4946489334106445,
+  "stoi": 0.9959778567979948,
+  "tone": 0.37600537662701444
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.169719934463501,
+  "stoi": 0.9490599734718818,
+  "tone": 1.8478499563991098
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.0313830375671387,
+  "stoi": 0.969418607977783,
+  "tone": 0.27357404798321777
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.1266672611236572,
+  "stoi": 0.9721226353349334,
+  "tone": 0.6736164226334603
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.0308964252471924,
+  "stoi": 0.9715521958200672,
+  "tone": 0.2663774406493968
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.1704376935958862,
+  "stoi": 0.9458062849070686,
+  "tone": 1.8720418818537605
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.8452699184417725,
+  "stoi": 0.9952660956380123,
+  "tone": 0.05623939507169161
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.7834150791168213,
+  "stoi": 0.9911458732235947,
+  "tone": 0.39512792889239123
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.69267201423645,
+  "stoi": 0.9941835982500112,
+  "tone": 0.5957512822093278
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.8001444339752197,
+  "stoi": 0.9943430976896597,
+  "tone": 0.04342832637784295
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.9699716567993164,
+  "stoi": 0.9912767800492102,
+  "tone": 0.3643087580670006
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.3185200691223145,
+  "stoi": 0.9783254685707696,
+  "tone": 9.915930881011596
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 4.316903591156006,
+  "stoi": 0.9736661496600638,
+  "tone": 9.82220766967444
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.433938026428223,
+  "stoi": 0.9800326931822454,
+  "tone": 9.079023082786875
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 4.336087226867676,
+  "stoi": 0.9785123023416864,
+  "tone": 9.78918525809824
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.322976589202881,
+  "stoi": 0.97294948057712,
+  "tone": 9.938970067979584
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.2312257289886475,
+  "stoi": 0.9998329098847337,
+  "tone": 0.012025199340932997
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.130425214767456,
+  "stoi": 0.9918134390974621,
+  "tone": 0.9111872132124128
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.381491184234619,
+  "stoi": 0.999290357437151,
+  "tone": 0.4907586867882223
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.4133493900299072,
+  "stoi": 0.9991460751819561,
+  "tone": 0.051290944563232604
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 2.898254632949829,
+  "stoi": 0.9918431918965971,
+  "tone": 0.9060358822928242
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 2.6443960666656494,
+  "stoi": 0.9588751563532308,
+  "tone": 0.6830294180296355
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 2.666311502456665,
+  "stoi": 0.9545754269768819,
+  "tone": 0.710345964131172
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 2.669149875640869,
+  "stoi": 0.9575217149493213,
+  "tone": 0.8590282319581206
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 2.583124876022339,
+  "stoi": 0.9256109586448993,
+  "tone": 1.7571729430226597
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 2.6455836296081543,
+  "stoi": 0.9558108744693529,
+  "tone": 0.7105421562022143
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.518272876739502,
+  "stoi": 0.8868372710102708,
+  "tone": 5.63054341869505
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.196199893951416,
+  "stoi": 0.9164997908848157,
+  "tone": 6.782860100139756
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.0803208351135254,
+  "stoi": 0.9213531541629649,
+  "tone": 5.898886045722272
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.227861166000366,
+  "stoi": 0.9229368477268383,
+  "tone": 6.389715790553185
+ },
+ {
+  "clip": "ls_F_3570-5694-0001",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.551905870437622,
+  "stoi": 0.8778015060577876,
+  "tone": 5.978553133615332
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643886566162109,
+  "stoi": 0.9999999958504084,
+  "tone": 0.005608855717676183
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 4.375144004821777,
+  "stoi": 0.9972549264610295,
+  "tone": 0.7655053934979124
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.3952155113220215,
+  "stoi": 0.9971544313766123,
+  "tone": 0.5208004487716652
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 4.347546100616455,
+  "stoi": 0.9991490287149222,
+  "tone": 0.03885459918840439
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.407192230224609,
+  "stoi": 0.9975411016469428,
+  "tone": 0.7818287429830543
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.1700518131256104,
+  "stoi": 0.9398245625647976,
+  "tone": 1.2652084848355831
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.3400862216949463,
+  "stoi": 0.9564357799378774,
+  "tone": 0.6376625710195339
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.420548915863037,
+  "stoi": 0.9567858368644998,
+  "tone": 0.4929699376740445
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.3489251136779785,
+  "stoi": 0.9581821304767724,
+  "tone": 0.3049488990905584
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.1700907945632935,
+  "stoi": 0.9358026842195019,
+  "tone": 1.717220984120833
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.7125128507614136,
+  "stoi": 0.9719851230751998,
+  "tone": 0.26913826735265745
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.660637855529785,
+  "stoi": 0.9761208176114335,
+  "tone": 0.82851740786681
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.8203155994415283,
+  "stoi": 0.9766437333291237,
+  "tone": 0.43535125339563524
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.6834278106689453,
+  "stoi": 0.9776992297793295,
+  "tone": 0.11182459336618204
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.8680567741394043,
+  "stoi": 0.9701765190825974,
+  "tone": 0.8940254282655766
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 4.422608375549316,
+  "stoi": 0.9685935818840786,
+  "tone": 9.93097705950678
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 4.363865852355957,
+  "stoi": 0.9654305128987971,
+  "tone": 9.473477310880607
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 4.459816932678223,
+  "stoi": 0.9709787152501302,
+  "tone": 8.19239440214972
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 4.359896659851074,
+  "stoi": 0.9661109589467725,
+  "tone": 9.741682337925878
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 4.419543743133545,
+  "stoi": 0.9667502940845017,
+  "tone": 9.62596986616012
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 3.620837450027466,
+  "stoi": 0.999607246682511,
+  "tone": 0.007126354551655901
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.491562843322754,
+  "stoi": 0.9922951851058748,
+  "tone": 1.2900372467630765
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.754323720932007,
+  "stoi": 0.9986112649900314,
+  "tone": 0.04502970614639423
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.763038158416748,
+  "stoi": 0.9984573212410228,
+  "tone": 0.05614007086660146
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.3350956439971924,
+  "stoi": 0.9927275587490959,
+  "tone": 1.2386714175407043
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 3.56191349029541,
+  "stoi": 0.9817831719430613,
+  "tone": 0.4075834786775698
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.5119967460632324,
+  "stoi": 0.9774884546533895,
+  "tone": 1.005515092174086
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.588773250579834,
+  "stoi": 0.9795432149133366,
+  "tone": 0.7968298278365411
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.514585494995117,
+  "stoi": 0.9655157364994074,
+  "tone": 1.0611912226617914
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.572444438934326,
+  "stoi": 0.9777803817340656,
+  "tone": 1.0391931329326782
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.5221632719039917,
+  "stoi": 0.8118089364404462,
+  "tone": 4.4088546031736096
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 2.107316255569458,
+  "stoi": 0.8448963619735365,
+  "tone": 5.9893664298202545
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 2.000406265258789,
+  "stoi": 0.8467038194858709,
+  "tone": 4.565080370750779
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.1814465522766113,
+  "stoi": 0.8481085835187454,
+  "tone": 6.000801899425364
+ },
+ {
+  "clip": "ls_F_3575-170457-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.465447187423706,
+  "stoi": 0.80561247730984,
+  "tone": 4.3236069497331515
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clean",
+  "variant": "unprocessed",
+  "pesq": 4.643794536590576,
+  "stoi": 0.9999999948438897,
+  "tone": 0.00509149445391483
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clean",
+  "variant": "full",
+  "pesq": 3.8714351654052734,
+  "stoi": 0.9925276199238179,
+  "tone": 0.3841005845393492
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clean",
+  "variant": "full_settled",
+  "pesq": 4.148438930511475,
+  "stoi": 0.9948674582063194,
+  "tone": 1.2290189146530517
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clean",
+  "variant": "denoise_only",
+  "pesq": 3.9102859497070312,
+  "stoi": 0.9970563256847845,
+  "tone": 0.04858929258707631
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clean",
+  "variant": "no_denoise",
+  "pesq": 4.1210408210754395,
+  "stoi": 0.9931470656010284,
+  "tone": 0.3879292858155314
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hiss",
+  "variant": "unprocessed",
+  "pesq": 1.2459924221038818,
+  "stoi": 0.9502933175933782,
+  "tone": 0.2626819229027259
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hiss",
+  "variant": "full",
+  "pesq": 2.0983710289001465,
+  "stoi": 0.948936187135928,
+  "tone": 0.45919835838655726
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hiss",
+  "variant": "full_settled",
+  "pesq": 2.159205198287964,
+  "stoi": 0.9510024865360345,
+  "tone": 1.3166684468748353
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hiss",
+  "variant": "denoise_only",
+  "pesq": 2.0964155197143555,
+  "stoi": 0.9527972170500615,
+  "tone": 0.2083664774904103
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hiss",
+  "variant": "no_denoise",
+  "pesq": 1.2715904712677002,
+  "stoi": 0.9428323690567436,
+  "tone": 0.3071742335449687
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hum",
+  "variant": "unprocessed",
+  "pesq": 1.8321917057037354,
+  "stoi": 0.9902611333804434,
+  "tone": 0.06571741079571286
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hum",
+  "variant": "full",
+  "pesq": 2.2434983253479004,
+  "stoi": 0.9798123088483894,
+  "tone": 0.3697712573007834
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hum",
+  "variant": "full_settled",
+  "pesq": 2.440730094909668,
+  "stoi": 0.9815170244174495,
+  "tone": 1.214037129860172
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hum",
+  "variant": "denoise_only",
+  "pesq": 2.2633767127990723,
+  "stoi": 0.9842163221429177,
+  "tone": 0.10281110425818143
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "hum",
+  "variant": "no_denoise",
+  "pesq": 1.9780070781707764,
+  "stoi": 0.983473974391452,
+  "tone": 0.3782355948784459
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "thin",
+  "variant": "unprocessed",
+  "pesq": 3.684239387512207,
+  "stoi": 0.9660629443927405,
+  "tone": 10.184348361749489
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "thin",
+  "variant": "full",
+  "pesq": 3.6751456260681152,
+  "stoi": 0.9605093474075027,
+  "tone": 9.184973338645788
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "thin",
+  "variant": "full_settled",
+  "pesq": 3.9106738567352295,
+  "stoi": 0.9664996184250125,
+  "tone": 7.840302758964766
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "thin",
+  "variant": "denoise_only",
+  "pesq": 3.5924506187438965,
+  "stoi": 0.9629403110756177,
+  "tone": 10.10755442433405
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "thin",
+  "variant": "no_denoise",
+  "pesq": 3.7001254558563232,
+  "stoi": 0.9606596806395246,
+  "tone": 9.227806215844293
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "low",
+  "variant": "unprocessed",
+  "pesq": 4.151976585388184,
+  "stoi": 0.9995352682442008,
+  "tone": 0.005306757622822289
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "low",
+  "variant": "full",
+  "pesq": 3.6005971431732178,
+  "stoi": 0.9926665399261998,
+  "tone": 0.3207740141756956
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "low",
+  "variant": "full_settled",
+  "pesq": 3.9187729358673096,
+  "stoi": 0.9970542679756834,
+  "tone": 1.1905330201360746
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "low",
+  "variant": "denoise_only",
+  "pesq": 3.9054319858551025,
+  "stoi": 0.9967418412119117,
+  "tone": 0.05673838104591411
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "low",
+  "variant": "no_denoise",
+  "pesq": 3.5197319984436035,
+  "stoi": 0.9934851543425463,
+  "tone": 0.34096724873955886
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clipping",
+  "variant": "unprocessed",
+  "pesq": 4.19023323059082,
+  "stoi": 0.9978593941082007,
+  "tone": 0.12341146002622752
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clipping",
+  "variant": "full",
+  "pesq": 3.5058045387268066,
+  "stoi": 0.9903399577109739,
+  "tone": 0.561106348564232
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clipping",
+  "variant": "full_settled",
+  "pesq": 3.9221482276916504,
+  "stoi": 0.9930817895034936,
+  "tone": 1.2360687520357088
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clipping",
+  "variant": "denoise_only",
+  "pesq": 3.514117956161499,
+  "stoi": 0.9861160820235474,
+  "tone": 0.48037561529183315
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "clipping",
+  "variant": "no_denoise",
+  "pesq": 3.8493144512176514,
+  "stoi": 0.9918096067248084,
+  "tone": 0.5375775501692206
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "laptop",
+  "variant": "unprocessed",
+  "pesq": 1.4337745904922485,
+  "stoi": 0.8153831916891924,
+  "tone": 5.799961909752621
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "laptop",
+  "variant": "full",
+  "pesq": 1.9327960014343262,
+  "stoi": 0.8545669723439293,
+  "tone": 6.60457900246443
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "laptop",
+  "variant": "full_settled",
+  "pesq": 1.848606824874878,
+  "stoi": 0.8558254203184412,
+  "tone": 5.326849447586754
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "laptop",
+  "variant": "denoise_only",
+  "pesq": 2.0441529750823975,
+  "stoi": 0.8603798802863895,
+  "tone": 7.445497298627938
+ },
+ {
+  "clip": "ls_M_4077-13751-0000",
+  "condition": "laptop",
+  "variant": "no_denoise",
+  "pesq": 1.4067093133926392,
+  "stoi": 0.8043874521989002,
+  "tone": 5.325996897691102
+ }
+]

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+eval/corpus/
+eval/out/
+sitecheck/out/
+.DS_Store
+eval/.venv/
+sitecheck/ext/probe-*.js
+sitecheck/ext/rnnoise.wasm
+__pycache__/

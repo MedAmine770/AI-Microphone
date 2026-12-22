@@ -1,0 +1,15 @@
+{
+  "clips": 40,
+  "bands": [
+    "low",
+    "lowmid",
+    "presence",
+    "air"
+  ],
+  "targetDb": [
+    1.9,
+    5.4,
+    -4.5,
+    -13.2
+  ]
+}
