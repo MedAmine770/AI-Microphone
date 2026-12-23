@@ -10,7 +10,9 @@ export interface EqBand {
 
 export interface ChainSettings {
   enabled: boolean;
+  /** Base high-pass (12 dB/oct). With rumbleAuto, rises to 100 Hz (24 dB/oct) while rumble is detected. */
   highpassHz: number;
+  rumbleAuto: boolean;
   /** strength is the maximum; with auto, it eases off when the mic is already clean. */
   noise: { enabled: boolean; strength: number; auto: boolean };
   humNotch: { enabled: boolean; baseHz: 50 | 60; harmonics: number; depthDb: number };
@@ -25,7 +27,8 @@ export interface ChainSettings {
 
 export const DEFAULT_SETTINGS: ChainSettings = {
   enabled: true,
-  highpassHz: 80,
+  highpassHz: 60,
+  rumbleAuto: true,
   noise: { enabled: true, strength: 1, auto: true },
   humNotch: { enabled: false, baseHz: 60, harmonics: 3, depthDb: 18 },
   tone: { auto: true, maxBoostDb: 6, maxCutDb: 9 },
@@ -36,7 +39,7 @@ export const DEFAULT_SETTINGS: ChainSettings = {
 };
 
 export const RANGES = {
-  highpassHz: [40, 150],
+  highpassHz: [20, 150],
   noiseStrength: [0, 1],
   humHarmonics: [1, 4],
   humDepthDb: [0, 24],
@@ -81,6 +84,7 @@ export function clampSettings(input: unknown, base: ChainSettings = DEFAULT_SETT
   return {
     enabled: bool(s.enabled, base.enabled),
     highpassHz: num(s.highpassHz, R.highpassHz, base.highpassHz),
+    rumbleAuto: bool(s.rumbleAuto, base.rumbleAuto),
     noise: {
       enabled: bool(noise.enabled, base.noise.enabled),
       strength: num(noise.strength, R.noiseStrength, base.noise.strength),

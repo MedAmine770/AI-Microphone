@@ -72,6 +72,8 @@ describe("rnnoise", () => {
 
   it("removes background noise in speech pauses (≥ 10 dB) while keeping the speech (within 3 dB)", () => {
     const d = new Denoiser(loadWasm());
+    d.setStrength(1);
+    (d as any).strength = 1;
     const speech = vowels(6, 0.3);
     const x = add(speech, noise(FS * 6, 0.01));
     const y = x.slice();
@@ -102,10 +104,15 @@ describe("adaptive noise strength", () => {
     });
     return d;
   };
-  it("eases off on a clean mic", () => {
+  it("does no harm on a clean mic: strength goes to 0", () => {
     const d = run(add(vowels(8, 0.3), noise(FS * 8, 0.00005)));
     expect(d.snrDb!).toBeGreaterThan(35);
-    expect(d.currentStrength).toBeLessThan(0.5);
+    expect(d.currentStrength).toBe(0);
+  });
+  it("starts a new mic at 0 (do no harm) until it knows the mic is noisy", () => {
+    const d = new Denoiser(loadWasm());
+    d.setStrength(1, true);
+    expect(d.currentStrength).toBe(0);
   });
   it("stays at full strength on a noisy mic", () => {
     const d = run(add(vowels(8, 0.3), noise(FS * 8, 0.03)));
@@ -314,6 +321,48 @@ describe("chain", () => {
   });
 });
 
+describe("rumble", () => {
+  const lowRumble = (n: number) => {
+    const x = noise(n, 0.3, 21);
+    const lp = [new Biquad("lowpass", FS, 50, 0.7), new Biquad("lowpass", FS, 50, 0.7)];
+    for (const f of lp) f.processBlock(x);
+    return x;
+  };
+  it("keeps the gentle 60 Hz high-pass on speech without rumble", () => {
+    const c = new Chain(loadWasm());
+    inBlocks(vowels(5, 0.3), 128, (i, o) => c.process(i, o));
+    expect(c.getStats().rumble).toBe(false);
+    expect(c.getStats().highpassHz).toBe(60);
+  });
+  it("moves to 100 Hz when rumble is detected, and back when it stops", () => {
+    const c = new Chain(loadWasm());
+    inBlocks(add(vowels(5, 0.1), lowRumble(FS * 5)), 128, (i, o) => c.process(i, o));
+    expect(c.getStats().rumble).toBe(true);
+    expect(c.getStats().highpassHz).toBe(100);
+    inBlocks(vowels(10, 0.3), 128, (i, o) => c.process(i, o));
+    expect(c.getStats().rumble).toBe(false);
+    expect(c.getStats().highpassHz).toBe(60);
+  });
+});
+
+describe("saved state (next call starts where the last one settled)", () => {
+  it("restores leveler gain, noise strength and tone; ignores garbage", () => {
+    const a = new Chain(loadWasm());
+    const quiet = add(vowels(8, 0.01), noise(FS * 8, 0.002));
+    inBlocks(quiet, 128, (i, o) => a.process(i, o));
+    const st = a.getState();
+    expect(st.levelerGainDb).toBeGreaterThan(10);
+    const b = new Chain(loadWasm());
+    b.restoreState(JSON.parse(JSON.stringify(st)));
+    expect(b.getState().levelerGainDb).toBeCloseTo(st.levelerGainDb, 5);
+    expect(b.getState().snrDb).toBeCloseTo(st.snrDb!, 5);
+    const c = new Chain(loadWasm());
+    for (const junk of [null, 5, "x", { v: 2 }, { v: 1, levelerGainDb: 1e9, snrDb: NaN, toneGainsDb: "no" }]) c.restoreState(junk);
+    expect(c.getState().levelerGainDb).toBeLessThanOrEqual(18);
+    expect(c.getState().snrDb).toBe(null);
+  });
+});
+
 describe("settings", () => {
   it("garbage becomes the defaults", () => {
     expect(clampSettings(null)).toEqual(DEFAULT_SETTINGS);
@@ -332,6 +381,7 @@ describe("settings", () => {
       limiter: { ceilingDb: 6 },
     });
     expect(s.highpassHz).toBe(150);
+    expect(clampSettings({ highpassHz: 5 }).highpassHz).toBe(20);
     expect(s.noise.strength).toBe(1);
     expect(s.noise.auto).toBe(true);
     expect(s.humNotch).toEqual({ enabled: true, baseHz: 60, harmonics: 4, depthDb: 24 });

@@ -31,13 +31,14 @@ inside the worklet, and pass fake-mic audio through it.
    suppression back on instead of running with none (built in Milestone 2).
 3. **The page's own world is enough.** Running in the extension's isolated world gave no advantage
    for the worklet: the worklet always follows the page's policy.
-4. **The audio engine starts paused on every site** until the user clicks or types. It resumed
-   after a key press in every case. The extension must create/resume it at getUserMedia time
-   and fall back to the plain mic if it's still paused (as planned).
+4. **The audio engine starts paused on every site** until the user clicks or types.
+   *Correction (2026-12-23):* this check said it "resumed after a key press"; that was not a valid test,
+   because Playwright's script calls count as a user gesture. Redone properly: an engine started
+   *after* the mic is live runs without any click. The extension now opens the mic first, then starts
+   its engine, and falls back to the plain mic if it's still paused. See RESULTS.md, "Paused audio".
 5. Meet requires Trusted Types; loading the worklet by URL was not affected.
 
-## Needs your sign-in to confirm
+## Untested in v0.1
 
-- **Teams (work/school):** the only site I couldn't reach. A test account, or you running the
-  check signed in, would confirm it. Expected result: JS RNNoise (no WebAssembly).
+- **Teams (work/school): untested, skipped for v0.1** (as decided). Expected: plain-JS RNNoise (no WebAssembly).
 - Optional: one real call on Meet, Zoom and Discord in Milestone 2/3 to confirm the in-call page.

@@ -8,8 +8,11 @@ Conditions (each written to eval/out/degraded/<condition>/<id>.wav):
   low       speech at -45 dBFS with preamp hiss at -80 dBFS, 16-bit
   clipping  driven 8 dB into hard clipping
   laptop    thin + fan noise (SNR 12 dB) + speech at -35 dBFS
+  rumble    low-frequency rumble below 60 Hz (handling noise / traffic), SNR 5 dB
+  keyboard  typing: key press + release clicks in bursts, SNR 10 dB (RMS)
+  echo      room reverberation: RT60 0.5 s, direct-to-reverberant ratio +3 dB
 
-All noises here are synthetic. Real-world noise (keyboards, babble, traffic) is not covered yet.
+All noises and the room response here are synthetic. Real-world noise (keyboards, babble, traffic) is not covered yet.
 """
 import json
 from pathlib import Path
@@ -20,7 +23,7 @@ from scipy.signal import butter, lfilter, sosfilt
 
 ROOT = Path(__file__).resolve().parents[2]
 FS = 48000
-CONDITIONS = ["clean", "hiss", "hum", "thin", "low", "clipping", "laptop"]
+CONDITIONS = ["clean", "hiss", "hum", "thin", "low", "clipping", "laptop", "rumble", "keyboard", "echo"]
 
 
 def active_rms(x: np.ndarray) -> float:
@@ -91,7 +94,55 @@ def degrade(x: np.ndarray, cond: str, seed: int) -> np.ndarray:
         fan = sosfilt(butter(2, 2000, "lowpass", fs=FS, output="sos"), pink(n, rng))
         y = at_snr(thin(x), fan, 12)
         return set_level(y, -35)
+    if cond == "rumble":
+        r = np.cumsum(rng.standard_normal(n))  # brown noise
+        r = sosfilt(butter(4, 60, "lowpass", fs=FS, output="sos"), r - np.mean(r))
+        r = sosfilt(butter(2, 15, "highpass", fs=FS, output="sos"), r)
+        return at_snr(x, r, 5)
+    if cond == "keyboard":
+        return at_snr(x, keyboard(n, rng), 10)
+    if cond == "echo":
+        return reverb(x, rng)
     raise ValueError(cond)
+
+
+def click(rng: np.random.Generator) -> np.ndarray:
+    """One key transient: a short bright burst plus a small low thump."""
+    m = int(0.012 * FS)
+    t = np.arange(m) / FS
+    burst = rng.standard_normal(m) * np.exp(-t / 0.0015)
+    burst = sosfilt(butter(2, [1500, 6000], "bandpass", fs=FS, output="sos"), burst)
+    thump = np.sin(2 * np.pi * 220 * t) * np.exp(-t / 0.004) * 0.3
+    return burst + thump * np.max(np.abs(burst))
+
+
+def keyboard(n: int, rng: np.random.Generator) -> np.ndarray:
+    out = np.zeros(n)
+    t = rng.uniform(0, 0.5)
+    while t < n / FS - 0.2:
+        burst_end = t + rng.uniform(1.0, 3.0)  # a burst of typing
+        while t < min(burst_end, n / FS - 0.2):
+            for offset, gain in ((0.0, 1.0), (rng.uniform(0.07, 0.12), 0.6)):  # press, release
+                i = int((t + offset) * FS)
+                c = click(rng) * gain * rng.uniform(0.6, 1.2)
+                out[i:i + len(c)] += c[: max(0, n - i)]
+            t += rng.exponential(1 / 7)  # ~7 keys per second
+        t = burst_end + rng.uniform(0.3, 1.5)  # pause between bursts
+    return out
+
+
+def reverb(x: np.ndarray, rng: np.random.Generator, rt60: float = 0.5, drr_db: float = 3.0) -> np.ndarray:
+    """Synthetic room: direct path at t=0 plus exponentially decaying diffuse tail (no added delay)."""
+    m = int(rt60 * 1.2 * FS)
+    t = np.arange(m) / FS
+    tail = rng.standard_normal(m) * np.exp(-6.91 * t / rt60)
+    tail[: int(0.002 * FS)] = 0  # reflections start after 2 ms
+    tail = sosfilt(butter(1, 4000, "lowpass", fs=FS, output="sos"), tail)  # walls absorb highs
+    tail *= 10 ** (-drr_db / 20) / np.sqrt(np.sum(tail ** 2))
+    h = tail
+    h[0] = 1.0
+    y = np.convolve(x, h)[: len(x)]
+    return y * (active_rms(x) / active_rms(y))
 
 
 def main() -> None:

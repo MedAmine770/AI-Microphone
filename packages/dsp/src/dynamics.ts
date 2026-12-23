@@ -16,17 +16,24 @@ export class Leveler {
   gainDb = 0;
 
   private k = new KWeighting();
-  private ms = 0; // short-term K-weighted mean square (~400 ms)
-  private msCoef: number;
+  private ms = 0; // speech-gated long-term K-weighted mean square of the input
   private gainLin = 1;
   private gainSmooth: number;
   private speechSamples = 0;
+  private restored = false;
   private fs: number;
 
   constructor(fs: number) {
     this.fs = fs;
-    this.msCoef = coef(400, fs);
     this.gainSmooth = coef(20, fs);
+  }
+
+  /** Starts from the gain a previous call settled on (same mic). */
+  restoreGain(db: number): void {
+    if (!Number.isFinite(db)) return;
+    this.gainDb = Math.min(this.maxGainDb, Math.max(this.minGainDb, db));
+    this.gainLin = dbToLin(this.gainDb);
+    this.restored = true;
   }
 
   /** `vad` is the speech probability for this block (0..1). */
@@ -37,19 +44,25 @@ export class Leveler {
       const y = this.k.process(buf[i]);
       acc += y * y;
     }
-    const blockMs = acc / n;
-    const a = Math.pow(this.msCoef, n);
-    this.ms = a * this.ms + (1 - a) * blockMs;
+    const blockMs = acc / n; // measured before this stage's gain is applied: the input level
 
-    if (vad > 0.6 && msToLufs(this.ms) > -60) {
+    if (vad > 0.6 && msToLufs(blockMs) > -70) {
+      // Speech loudness over ~3 s of speech (faster for the first second), so the gain
+      // follows the speaker, not each word.
+      const tau = this.speechSamples < this.fs ? 0.5 : 3;
+      const a = Math.exp(-n / (tau * this.fs));
+      this.ms = this.speechSamples ? a * this.ms + (1 - a) * blockMs : blockMs;
       this.speechSamples += n;
       const desired = Math.min(this.maxGainDb, Math.max(this.minGainDb, this.targetLufs - msToLufs(this.ms)));
-      // Fast during the first 1.5 s of speech (find the level), then gentle: 3 dB/s up, 6 dB/s down.
-      const warm = this.speechSamples < 1.5 * this.fs;
-      const up = ((warm ? 30 : 3) * n) / this.fs;
-      const down = ((warm ? 30 : 6) * n) / this.fs;
       const d = desired - this.gainDb;
-      this.gainDb += d > 0 ? Math.min(d, up) : Math.max(d, -down);
+      if (Math.abs(d) > 1 || this.speechSamples < 1.5 * this.fs) {
+        // First 1.5 s of speech: ease in at 12 dB/s (new mic) or 6 dB/s (restored), then 3 dB/s up, 6 dB/s down.
+        const warm = this.speechSamples < 1.5 * this.fs;
+        const warmRate = this.restored ? 6 : 12;
+        const up = ((warm ? warmRate : 3) * n) / this.fs;
+        const down = ((warm ? Math.max(warmRate, 6) : 6) * n) / this.fs;
+        this.gainDb += d > 0 ? Math.min(d, up) : Math.max(d, -down);
+      }
     }
     this.gainDb = Math.min(this.maxGainDb, Math.max(this.minGainDb, this.gainDb));
 

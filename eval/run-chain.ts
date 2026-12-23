@@ -18,8 +18,16 @@ export const VARIANTS: Record<string, unknown> = {
   // Same as full, but the chain first hears the clip once (like a user a few seconds into a call),
   // so the leveler and noise estimate have settled. Cold start is the 'full' variant.
   full_settled: {},
+  // Next call on the same mic: starts from the state the previous clip (same condition) settled on.
+  full_saved: {},
+  // Tradeoff check: 40 Hz, or 20 Hz (effectively no high-pass), instead of 60 Hz (settled).
+  hp40_settled: { highpassHz: 40 },
+  hp20_settled: { highpassHz: 20 },
+  // Tradeoff check: never switch to the 100 Hz rumble filter.
+  norumble_settled: { rumbleAuto: false },
 };
-const SETTLED = new Set(["full_settled"]);
+const SETTLED = new Set(["full_settled", "hp40_settled", "hp20_settled", "norumble_settled"]);
+const SAVED = new Set(["full_saved"]);
 
 const degradedDir = resolve(root, "eval/out/degraded");
 const conditions = readdirSync(degradedDir);
@@ -29,11 +37,13 @@ for (const [variant, settings] of Object.entries(VARIANTS)) {
   for (const cond of conditions) {
     const outDir = resolve(root, `eval/out/processed/${variant}/${cond}`);
     mkdirSync(outDir, { recursive: true });
-    for (const f of readdirSync(resolve(degradedDir, cond)).filter((f) => f.endsWith(".wav"))) {
+    let saved: unknown = null;
+    for (const f of readdirSync(resolve(degradedDir, cond)).filter((f) => f.endsWith(".wav")).sort()) {
       const { fs, data } = readWav(resolve(degradedDir, cond, f));
       if (fs !== 48000) throw new Error(`${f}: expected 48 kHz`);
       const chain = new Chain(wasm, settings);
       const L = chain.latency;
+      if (SAVED.has(variant) && saved) chain.restoreState(saved);
       if (SETTLED.has(variant)) {
         const tmp = new Float32Array(128);
         for (let s = 0; s + 128 <= data.length; s += 128) chain.process(data.subarray(s, s + 128), tmp);
@@ -47,7 +57,8 @@ for (const [variant, settings] of Object.entries(VARIANTS)) {
         const e = Math.min(input.length, s + 128);
         chain.process(input.subarray(s, e), out.subarray(s, e));
       }
-      if (SETTLED.has(variant)) {
+      if (SAVED.has(variant)) saved = chain.getState();
+      if (SETTLED.has(variant) || SAVED.has(variant)) {
         writeWav(resolve(outDir, f), fs, out.subarray(L));
         chain.destroy();
         continue;

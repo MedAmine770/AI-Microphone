@@ -107,6 +107,18 @@ export class AutoTone {
     for (let b = 0; b < this.eq.length; b++) this.eq[b].processBlock(buf);
   }
 
+  /** Starts from the corrections a previous call settled on (same mic). */
+  restoreGains(gains: unknown): void {
+    if (!Array.isArray(gains)) return;
+    for (let b = 0; b < TONE_BANDS.length; b++) {
+      const g = Number(gains[b]);
+      if (!Number.isFinite(g)) continue;
+      this.gainsDb[b] = Math.min(this.maxBoostDb, Math.max(-this.maxCutDb, g));
+      const band = TONE_BANDS[b];
+      this.eq[b].set(band.eqType, this.fs, band.eqHz, band.eqQ, this.gainsDb[b]);
+    }
+  }
+
   /** Measured speech level of each band relative to the 700–1500 Hz band, in dB (null before speech). */
   measuredRelDb(): (number | null)[] {
     if (!(this.ref.speech > 0)) return TONE_BANDS.map(() => null);

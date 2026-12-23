@@ -6,3 +6,4 @@ export * from "./dynamics.ts";
 export * from "./autotone.ts";
 export * from "./settings.ts";
 export * from "./chain.ts";
+export * from "./rumble.ts";

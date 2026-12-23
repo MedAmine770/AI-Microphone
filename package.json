@@ -20,6 +20,8 @@
     "typecheck": "tsc -p .",
     "eval": "bash eval/run.sh",
     "sitecheck": "cd sitecheck && node build.mjs && cd .. && node sitecheck/run.ts",
-    "build:rnnoise-js": "node scripts/build-rnnoise-js.mjs"
+    "build:rnnoise-js": "node scripts/build-rnnoise-js.mjs",
+    "build": "node packages/extension/build.mjs",
+    "e2e": "node e2e/run.ts"
   }
 }

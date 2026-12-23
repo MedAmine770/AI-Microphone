@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ClearMic</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <span class="logo" aria-hidden="true"></span>
+    <h1>ClearMic</h1>
+  </header>
+
+  <section id="status" class="status" aria-live="polite">
+    <div class="status-line"><span id="dot" class="dot"></span><strong id="status-title">…</strong></div>
+    <p id="status-text"></p>
+    <p id="status-detail" class="detail"></p>
+  </section>
+
+  <section class="controls">
+    <label class="row"><span>ClearMic</span><input type="checkbox" id="enabled" role="switch"></label>
+    <label class="row"><span>On <b id="site">this site</b></span><input type="checkbox" id="site-on" role="switch"></label>
+    <label class="row"><span>Noise removal</span><input type="checkbox" id="noise" role="switch"></label>
+    <label class="row"><span>Tone correction</span><input type="checkbox" id="tone" role="switch"></label>
+  </section>
+
+  <button id="test" class="button">Test your mic</button>
+  <script src="popup.js"></script>
+</body>
+</html>

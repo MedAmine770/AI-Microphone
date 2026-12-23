@@ -1,5 +1,88 @@
 # Results
 
+## Milestones 2+3 (2026-12-23): the extension, end to end
+
+### Done-means checklist
+
+| Requirement | Result | How it was checked |
+|---|---|---|
+| Load the extension and use it on a call | ✅ on a local call page; **real call not yet tried** (needs your accounts) | `npm run e2e`: 14/14 pass (Chromium, fake mic playing real speech) |
+| Test page plays before/after at matched loudness | ✅ played loudness differs by 0.00 LU | e2e: records 6 s, reads the loudness of both played versions |
+| Total added delay measured, under 40 ms | ✅ 30–31 ms on the call page (5/5 measurements, headless). Real audio device: chain 21 ms + browser plumbing 5–13 ms = 26–34 ms | Cross-correlation of the real mic vs the track the site gets, same recording path. See note below |
+| Stopping the mic releases it | ✅ also with clones: released only when the last copy stops | e2e: state of the real mic track |
+| Unplugging is handled | ✅ the site's track ends and fires `ended`; the popup says so | e2e: simulated unplug (real mic track ends) |
+| On failure: normal mic, never silence | ✅ the site gets the normal mic with Chrome's noise suppression back; popup: "Not active on this call" + what to do | e2e: forced failure |
+| Strict security policy (no WebAssembly) | ✅ runs the plain-JS noise removal | e2e: page with `script-src 'self'` |
+| Popup tells the truth | ✅ Working / Not active on this call (+ what to do) / Off / Off for this site | e2e on real popup + 11 unit tests |
+| Next call starts from saved settings | ✅ saved per mic (last 20 mics), restored on the next call | e2e + unit tests |
+
+**About the delay number.** ClearMic's own chain adds exactly 21 ms (1008 samples: RNNoise 20 ms,
+limiter 1 ms). On top of that, Chrome adds its own buffering whenever audio goes into and out of an
+audio engine. Measured with *no* processing at all: 5–13 ms on this Mac's real audio device, but
+15–65 ms in headless Chromium, which uses a fake speaker with a coarse clock and varies from one
+engine to the next. So headless numbers are not a fair test of the 40 ms limit: the e2e suite reports
+them and checks the limit only with `E2E_HEADED=1` (real device). I could not finish the headed e2e
+run (the Mac's audio stopped responding to headed browsers mid-session, with or without ClearMic),
+so the real-device figure comes from the separate plumbing measurement + the fixed 21 ms.
+**Please press "Check delay" on the test page on your machine** — that is the honest final check.
+(In headless, the test page's own delay check reads ~76 ms for the reason above.)
+
+### Paused audio (returning user, permission already granted)
+
+The site asks for the mic as the page loads, before any click. Fix built in: ClearMic opens the real
+mic *first*, then starts its audio engine (Chrome lets an audio engine run once a mic is live).
+
+| Test | Runs | Working | Fell back |
+|---|---|---|---|
+| Local page, mic requested on load, no click | 5 | 5 | 0 |
+| Same, strict security policy | 5 | 5 | 0 |
+
+Not yet measured on the real Meet / Zoom / Discord / free Teams call pages: they need signed-in
+accounts I don't have. The mechanism is the same on every site (Chrome's autoplay rule), so I expect
+the same result, but that is unconfirmed. If it does fall back, the popup says "Not active on this
+call" with: click the page, then turn your mic off and on. **Proposed simplest fix if it happens:**
+ClearMic restarts its engine on your next click and swaps the processed audio in, with no mic toggle.
+Not built, because the local tests show no fallback to fix.
+
+### Evaluation: now with rumble, keyboard and room echo
+
+Same 20 clips. Settled = a few seconds into the call. Full table: `eval/reports/eval.md`.
+
+| Condition | PESQ before | after (settled) | Δ | M1 Δ | Clips worse |
+|---|---|---|---|---|---|
+| clean | 4.64 | 4.37 | **−0.28** | −0.35 | 18/20 |
+| hiss | 1.26 | 2.25 | +0.99 | +0.94 | 0/20 |
+| hum | 1.84 | 2.82 | +0.98 | +0.86 | 0/20 |
+| thin | 4.02 | 4.13 | +0.12 | +0.11 | 0/20 |
+| low | 3.77 | 3.73 | −0.04 | −0.03 | 6/20 |
+| clipping | 3.52 | 3.46 | −0.06 | −0.07 | 9/20 |
+| laptop | 1.47 | 2.06 | +0.59 | +0.48 | 0/20 |
+| rumble (new) | 2.76 | 3.98 | +1.22 | — | 0/20 |
+| keyboard (new) | 1.23 | 1.25 | **+0.02** | — | 0/20 |
+| room echo (new) | 1.31 | 1.31 | **+0.01** | — | 1/20 |
+
+**Bad results, plainly:** keyboard clicks and room echo are essentially not fixed (+0.02, +0.01).
+RNNoise doesn't remove sharp clicks well, and nothing in the chain removes echo/reverb. Clean speech
+still loses 0.28 PESQ (target was 0.10).
+
+**Clean-speech tradeoff (target ≤ 0.10 loss not met).** Where the loss comes from:
+
+| Setting | clean | hum | rumble | hiss | laptop |
+|---|---|---|---|---|---|
+| Default: 60 Hz, rises to 100 Hz on rumble | 4.37 (−0.28) | 2.82 | 3.98 | 2.25 | 2.06 |
+| Rumble switch off (always 60 Hz) | 4.44 (−0.20) | 2.66 | 3.57 | 2.22 | 2.06 |
+| No high-pass at all (20 Hz) | 4.40 (−0.24) | 2.82 | 3.98 | 2.23 | 2.07 |
+
+- Several LibriSpeech "clean" recordings contain real low rumble (20–70 Hz at −8 to −17 dB of their
+  energy). The rumble switch correctly removes it, and PESQ counts that as damage because the
+  reference still has it. Scored against a rumble-free copy of the reference, the default chain is the
+  *best* of these settings (4.38 vs 4.27 for unprocessed).
+- Turning the rumble switch off would save 0.08 on clean but give up 0.41 on rumble and 0.16 on hum.
+  **I kept it on.** Your call if you'd rather favour clean mics.
+- Noise removal is fully off on clean mics (strength 0), as you asked. It now reaches full strength at
+  ≤ 20 dB measured SNR (was 15 dB): this cost 0.01 on clean and gained hum +0.24, laptop +0.07, low +0.06.
+- The rest (~0.1) is the high-pass phase shift and leveling; I stopped tuning there.
+
 ## Milestone 1 (2026-12-22): audio chain, offline
 
 20 LibriSpeech test-clean clips (10 female, 10 male speakers, 4–10 s), degraded 7 ways, run

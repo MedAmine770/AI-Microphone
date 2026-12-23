@@ -14,8 +14,8 @@ from scipy.io import wavfile
 from scipy.signal import resample_poly, welch
 
 ROOT = Path(__file__).resolve().parents[2]
-CONDITIONS = ["clean", "hiss", "hum", "thin", "low", "clipping", "laptop"]
-VARIANTS = ["full", "full_settled", "denoise_only", "no_denoise"]
+CONDITIONS = ["clean", "hiss", "hum", "thin", "low", "clipping", "laptop", "rumble", "keyboard", "echo"]
+VARIANTS = ["full", "full_saved", "full_settled", "hp40_settled", "hp20_settled", "norumble_settled", "denoise_only", "no_denoise"]
 WORSE = 0.05  # a PESQ drop smaller than this counts as "no change", not "worse"
 
 
@@ -74,33 +74,47 @@ def main() -> None:
     print(file=sys.stderr)
     out = ROOT / "eval/reports"
     out.mkdir(parents=True, exist_ok=True)
-    (out / "m1.json").write_text(json.dumps(rows, indent=1))
+    (out / "eval.json").write_text(json.dumps(rows, indent=1))
 
     def get(cond, variant, key):
         return np.array([r[key] for r in rows if r["condition"] == cond and r["variant"] == variant])
 
     lines = [
-        f"# Milestone 1: PESQ / STOI ({len(clips)} clips, {sum(not c['fullband'] for c in clips)} LibriSpeech)",
+        f"# Evaluation: PESQ / STOI ({len(clips)} clips, {sum(not c['fullband'] for c in clips)} LibriSpeech)",
         "",
         "PESQ wideband (1.0–4.64, higher is better) and STOI (0–1, higher is better), mean over clips.",
         f"'Worse' = clips where the full chain lowered PESQ by more than {WORSE} (STOI: by more than 0.01).",
         "Tone error: mean 1/3-octave level difference from the clean original, 125 Hz-6.3 kHz (dB, lower is better).",
         "",
-        "Cold start: the chain starts fresh on each 4-10 s clip. Settled: it has already heard a few seconds",
-        "(as a few seconds into a real call). Worse/tone columns use the settled result.",
+        "New mic: the chain starts fresh on each 4-10 s clip. Next call: it starts from the state the previous",
+        "clip on the same 'mic' (condition) settled on. Settled: it has already heard a few seconds of this clip.",
+        "Worse/tone columns use the settled result.",
         "",
-        "| Condition | PESQ before | PESQ after (cold) | PESQ after (settled) | Δ PESQ (settled) | STOI before | STOI after (settled) | Δ STOI | Worse (PESQ) | Worse (STOI) | Tone error before → after |",
-        "|---|---|---|---|---|---|---|---|---|---|---|",
+        "| Condition | PESQ before | after: new mic | after: next call | after: settled | Δ PESQ (settled) | STOI before | STOI after (settled) | Δ STOI | Worse (PESQ) | Worse (STOI) | Tone error before → after |",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for cond in CONDITIONS:
         pb, pa = get(cond, "unprocessed", "pesq"), get(cond, "full_settled", "pesq")
         pc = get(cond, "full", "pesq")
+        ps = get(cond, "full_saved", "pesq")
         sb, sa = get(cond, "unprocessed", "stoi"), get(cond, "full_settled", "stoi")
         lines.append(
-            f"| {cond} | {pb.mean():.2f} | {pc.mean():.2f} | {pa.mean():.2f} | {pa.mean() - pb.mean():+.2f} | "
+            f"| {cond} | {pb.mean():.2f} | {pc.mean():.2f} | {ps.mean():.2f} | {pa.mean():.2f} | {pa.mean() - pb.mean():+.2f} | "
             f"{sb.mean():.3f} | {sa.mean():.3f} | {sa.mean() - sb.mean():+.3f} | "
             f"{int(((pa - pb) < -WORSE).sum())}/{len(pb)} | {int(((sa - sb) < -0.01).sum())}/{len(sb)} | "
             f"{get(cond, 'unprocessed', 'tone').mean():.1f} → {get(cond, 'full_settled', 'tone').mean():.1f} dB |")
+    lines += [
+        "",
+        "## High-pass tradeoff (settled, mean PESQ)",
+        "",
+        "Default: 60 Hz, rising to 100 Hz while rumble is detected. Note: several LibriSpeech 'clean' recordings contain real",
+        "low rumble (20-70 Hz at -8 to -17 dB of their energy); PESQ counts removing it as damage, because the reference has it.",
+        "",
+        "| Condition | 60 Hz base (default) | 40 Hz base | 20 Hz (≈ no high-pass) | default, rumble switch off |",
+        "|---|---|---|---|---|",
+    ]
+    for cond in CONDITIONS:
+        lines.append(f"| {cond} | {get(cond, 'full_settled', 'pesq').mean():.2f} | {get(cond, 'hp40_settled', 'pesq').mean():.2f} | {get(cond, 'hp20_settled', 'pesq').mean():.2f} | {get(cond, 'norumble_settled', 'pesq').mean():.2f} |")
     lines += [
         "",
         "## What each part contributes (mean PESQ / STOI)",
@@ -110,9 +124,9 @@ def main() -> None:
     ]
     for cond in CONDITIONS:
         cells = [f"{get(cond, v, 'pesq').mean():.2f} / {get(cond, v, 'stoi').mean():.3f}"
-                 for v in ["unprocessed", *VARIANTS]]
+                 for v in ["unprocessed", "full", "full_settled", "denoise_only", "no_denoise"]]
         lines.append(f"| {cond} | " + " | ".join(cells) + " |")
-    (out / "m1.md").write_text("\n".join(lines) + "\n")
+    (out / "eval.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
 

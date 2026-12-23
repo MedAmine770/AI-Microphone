@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClearMic — test your mic</title>
+  <link rel="stylesheet" href="testpage.css">
+</head>
+<body>
+<main>
+  <header>
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <h1>Test your mic</h1>
+      <p class="sub">Record once, then hear your mic with and without ClearMic at the same loudness.</p>
+    </div>
+  </header>
+
+  <section class="card" id="record-card">
+    <h2><span class="step">1</span> Record 10 seconds</h2>
+    <p>Talk the way you would on a call. Leave a short pause somewhere so ClearMic can hear the room.</p>
+    <div class="row">
+      <label for="mic">Microphone</label>
+      <select id="mic"><option value="">Default microphone</option></select>
+    </div>
+    <div class="row">
+      <button id="record" class="primary">Start recording</button>
+      <div class="meter" aria-hidden="true"><div id="meter-bar"></div></div>
+      <span id="countdown" class="muted" aria-live="polite"></span>
+    </div>
+    <p id="record-error" class="error" role="alert"></p>
+  </section>
+
+  <section class="card" id="listen-card" hidden>
+    <h2><span class="step">2</span> Listen</h2>
+    <p class="muted" id="matched"></p>
+    <div class="ab" role="group" aria-label="Choose what you hear">
+      <button id="pick-before" class="seg" aria-pressed="false">Before</button>
+      <button id="pick-after" class="seg" aria-pressed="true">After (ClearMic)</button>
+    </div>
+    <div class="row">
+      <button id="play" class="primary">Play</button>
+      <span class="muted">Switch between Before and After while it plays.</span>
+    </div>
+    <p class="muted small">"After" is how ClearMic sounds a few seconds into a call, once it has settled on your mic.
+      This recording also teaches ClearMic your mic, so your next call starts from these settings.</p>
+  </section>
+
+  <section class="card" id="measure-card" hidden>
+    <h2><span class="step">3</span> What ClearMic measured</h2>
+    <dl id="measurements"></dl>
+    <p class="muted small">ClearMic can reduce noise, hum and rumble and even out your level. It can't bring back sound your mic
+      didn't pick up, such as missing bass on a thin-sounding mic, or undo distortion from a mic that clipped.</p>
+  </section>
+
+  <section class="card">
+    <h2>Delay check</h2>
+    <p>Measures how much delay ClearMic adds on this computer. Talk or clap for 4 seconds after pressing the button.</p>
+    <div class="row">
+      <button id="delay">Measure delay</button>
+      <span id="delay-result" aria-live="polite"></span>
+    </div>
+  </section>
+</main>
+<script src="testpage.js"></script>
+</body>
+</html>

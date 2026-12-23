@@ -8,3 +8,5 @@ eval/.venv/
 sitecheck/ext/probe-*.js
 sitecheck/ext/rnnoise.wasm
 __pycache__/
+e2e/out/
+packages/extension/dist/

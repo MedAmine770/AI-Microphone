@@ -8,6 +8,7 @@ import { Biquad } from "./biquad.ts";
 import { AutoTone } from "./autotone.ts";
 import { Denoiser } from "./denoiser.ts";
 import { Compressor, Leveler, Limiter } from "./dynamics.ts";
+import { RumbleDetector } from "./rumble.ts";
 import type { RnnoiseModule } from "./rnnoise.ts";
 import { clampSettings, DEFAULT_SETTINGS, type ChainSettings } from "./settings.ts";
 
@@ -25,12 +26,27 @@ export interface ChainStats {
   toneRelDb: (number | null)[];
   bypassCount: number;
   lastError: string | null;
+  rumble: boolean;
+  highpassHz: number;
 }
+
+/** What a call settled on, saved per mic so the next call starts from it. */
+export interface ChainState {
+  v: 1;
+  levelerGainDb: number;
+  snrDb: number | null;
+  toneGainsDb: number[];
+  rumble: boolean;
+}
+
+export const RUMBLE_HIGHPASS_HZ = 100;
 
 export class Chain {
   readonly fs = SAMPLE_RATE;
   private settings: ChainSettings = DEFAULT_SETTINGS;
   private hp = [new Biquad(), new Biquad()];
+  private hpStages = 1;
+  private rumble: RumbleDetector;
   private hum: Biquad[] = [];
   private denoiser: Denoiser | null;
   private tone: AutoTone;
@@ -44,13 +60,14 @@ export class Chain {
   private bypassPos = 0;
   private bypassOut = new Float32Array(128);
   private stats: ChainStats = {
-    vad: 0, snrDb: null, noiseStrength: 0, levelerGainDb: 0, compReductionDb: 0, toneGainsDb: [], toneNotCaptured: [], toneRelDb: [], bypassCount: 0, lastError: null,
+    vad: 0, snrDb: null, noiseStrength: 0, levelerGainDb: 0, compReductionDb: 0, toneGainsDb: [], toneNotCaptured: [], toneRelDb: [], bypassCount: 0, lastError: null, rumble: false, highpassHz: 60,
   };
 
   /** `rnnoise` may be null (no noise removal available): the chain still runs. */
   constructor(rnnoise: RnnoiseModule | null, settings?: unknown) {
     this.denoiser = rnnoise ? new Denoiser(rnnoise) : null;
     this.tone = new AutoTone(this.fs);
+    this.rumble = new RumbleDetector(this.fs);
     this.leveler = new Leveler(this.fs);
     this.comp = new Compressor(this.fs);
     this.limiter = new Limiter(this.fs, 1);
@@ -84,9 +101,7 @@ export class Chain {
     const s = clampSettings(input);
     this.settings = s;
     const fs = this.fs;
-    // 4th-order Butterworth high-pass (two biquads).
-    this.hp[0].set("highpass", fs, s.highpassHz, 0.5412);
-    this.hp[1].set("highpass", fs, s.highpassHz, 1.3066);
+    this.setHighpass();
     this.hum = s.humNotch.enabled
       ? Array.from({ length: s.humNotch.harmonics }, (_, k) =>
           new Biquad("peaking", fs, s.humNotch.baseHz * (k + 1), 20, -s.humNotch.depthDb))
@@ -102,6 +117,61 @@ export class Chain {
     this.comp.ratio = s.compressor.ratio;
     this.comp.setTimes(s.compressor.attackMs, s.compressor.releaseMs);
     this.limiter.setCeilingDb(s.limiter.ceilingDb);
+  }
+
+  /**
+   * High-pass: base frequency at 12 dB/oct (gentle, little phase shift). While rumble is
+   * detected: at least 100 Hz at 24 dB/oct.
+   */
+  private setHighpass(): void {
+    const s = this.settings;
+    const rumble = s.rumbleAuto && this.rumble.active;
+    if (rumble) {
+      const f = Math.max(s.highpassHz, RUMBLE_HIGHPASS_HZ);
+      this.hp[0].set("highpass", this.fs, f, 0.5412);
+      this.hp[1].set("highpass", this.fs, f, 1.3066);
+      this.hpStages = 2;
+      this.stats.highpassHz = f;
+    } else {
+      this.hp[0].set("highpass", this.fs, s.highpassHz, Math.SQRT1_2);
+      this.hpStages = 1;
+      this.stats.highpassHz = s.highpassHz;
+    }
+    this.stats.rumble = rumble;
+  }
+
+  /** Computer too slow: stop RNNoise (same delay, plain signal through that stage). */
+  suspendDenoiser(): void {
+    this.denoiser?.suspend();
+  }
+
+  get denoiserSuspended(): boolean {
+    return this.denoiser?.suspended ?? false;
+  }
+
+  /** Snapshot to save for this mic. */
+  getState(): ChainState {
+    return {
+      v: 1,
+      levelerGainDb: this.leveler.gainDb,
+      snrDb: this.denoiser?.snrDb ?? null,
+      toneGainsDb: [...this.tone.gainsDb],
+      rumble: this.rumble.active,
+    };
+  }
+
+  /** Starts from a previous call's state (same mic). Bad input is ignored. */
+  restoreState(input: unknown): void {
+    if (!input || typeof input !== "object") return;
+    const st = input as Partial<ChainState>;
+    if (st.v !== 1) return;
+    if (typeof st.levelerGainDb === "number") this.leveler.restoreGain(st.levelerGainDb);
+    if (typeof st.snrDb === "number") this.denoiser?.restoreSnr(st.snrDb);
+    this.tone.restoreGains(st.toneGainsDb);
+    if (typeof st.rumble === "boolean") {
+      this.rumble.restore(st.rumble);
+      this.setHighpass();
+    }
   }
 
   /** Processes `input` into `output` (same length, any length). Never throws. */
@@ -139,8 +209,9 @@ export class Chain {
     const s = this.settings;
     // Input sanity: non-finite input is passed through untouched by the bypass path.
     for (let i = 0; i < buf.length; i++) if (!Number.isFinite(buf[i])) throw new Error("non-finite input");
+    if (this.rumble.measure(buf) && s.rumbleAuto) this.setHighpass();
     this.hp[0].processBlock(buf);
-    this.hp[1].processBlock(buf);
+    if (this.hpStages === 2) this.hp[1].processBlock(buf);
     for (const h of this.hum) h.processBlock(buf);
     // RNNoise keeps running even at strength 0 so latency never changes mid-call.
     this.denoiser?.processBlock(buf);
