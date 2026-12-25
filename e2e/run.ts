@@ -4,12 +4,16 @@
 // page.evaluate before the mic is requested (Playwright's evaluate counts as a user gesture).
 import { chromium, type BrowserContext, type Page, type Worker } from "playwright";
 import { createServer } from "node:http";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 const root = resolve(import.meta.dirname, "..");
 const ext = resolve(root, "packages/extension/dist");
 const fakeMic = resolve(root, "e2e/fixtures/speech.wav");
+if (!existsSync(fakeMic)) {
+  console.error("Missing e2e/fixtures/speech.wav. Build it: eval/.venv/bin/python e2e/tools/make-fixture.py");
+  process.exit(2);
+}
 const appJs = readFileSync(resolve(root, "e2e/site/app.js"));
 const STRICT = "default-src 'self'; script-src 'self'; worker-src 'self'; connect-src 'self'";
 

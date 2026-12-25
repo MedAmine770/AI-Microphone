@@ -8,5 +8,26 @@ eval/.venv/
 sitecheck/ext/probe-*.js
 sitecheck/ext/rnnoise.wasm
 __pycache__/
+*.pyc
 e2e/out/
 packages/extension/dist/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+credentials*.json
+
+# Recordings and downloaded test speech (built locally, never committed)
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.opus
+*.webm
+e2e/fixtures/

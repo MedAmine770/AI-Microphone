@@ -36,7 +36,8 @@ npm run e2e              # 14 end-to-end tests in Chromium with a fake mic (buil
 E2E_HEADED=1 npm run e2e # same, on your real audio device; also enforces the 40 ms delay limit
 ```
 
-The e2e fake mic is `e2e/fixtures/speech.wav` (6 LibriSpeech clips, CC BY 4.0).
+The e2e fake mic `e2e/fixtures/speech.wav` (6 LibriSpeech clips) is built locally, never committed:
+prepare the eval corpus, then run `eval/.venv/bin/python e2e/tools/make-fixture.py`.
 
 ## Evaluation
 
