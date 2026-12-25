@@ -5,6 +5,7 @@ Stage 1 is a Chrome extension (in progress). Status: **Milestones 2+3 done — t
 
 - Site check (which call sites can run the chain): [docs/SITECHECK.md](docs/SITECHECK.md)
 - Evaluation results and known weaknesses: [docs/RESULTS.md](docs/RESULTS.md)
+- Earlier Python desktop app (kept as-is, not part of ClearMic): [legacy-desktop/](legacy-desktop/)
 
 ## The audio chain (`packages/dsp`)
 

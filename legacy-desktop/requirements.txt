@@ -1,0 +1,12 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+sounddevice>=0.4.6
+pyobjc-framework-CoreAudio>=10.0
+pyobjc-framework-AudioUnit>=10.0
+pyobjc-framework-AVFoundation>=10.0
+PyQt6>=6.5.0
+pyaudio>=0.2.13
+psutil>=5.9.0
+
