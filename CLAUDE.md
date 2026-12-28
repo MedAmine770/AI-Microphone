@@ -5,6 +5,10 @@
 - Work only in this project's own repo (`~/Desktop/AI mic`). Never commit or push from the repo in
   the home folder.
 - Remote: `origin` = https://github.com/MedAmine770/AI-Microphone.git, branch `main`.
+- Commit email for this repo only (`git config --local user.email`):
+  `149104739+MedAmine770@users.noreply.github.com` (the owner's GitHub noreply address, so commits
+  count on GitHub). Don't change the global git config or the name. Commits before 2026-12-28
+  used another email and are left as they are.
 - GitHub may have commits this Mac doesn't (see the daily check-in below). Pull from `main` with a
   merge, never a rebase (`git pull --no-rebase origin main`), before starting work and before every push.
 - After every prompt that changes files:
