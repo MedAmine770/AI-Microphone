@@ -5,6 +5,8 @@
 - Work only in this project's own repo (`~/Desktop/AI mic`). Never commit or push from the repo in
   the home folder.
 - Remote: `origin` = https://github.com/MedAmine770/AI-Microphone.git, branch `main`.
+- GitHub may have commits this Mac doesn't (see the daily check-in below). Pull from `main` with a
+  merge, never a rebase (`git pull --no-rebase origin main`), before starting work and before every push.
 - After every prompt that changes files:
   1. Run `npm run typecheck` and `npm test`.
   2. Review what is staged (`git status`, `git diff --cached --stat`). Never commit secrets, API
@@ -12,7 +14,9 @@
   3. Commit with a short message saying what changed, then push.
   - Tests fail or the work is unfinished: push to branch `wip` instead, keep `main` working, and
     say what's broken.
-  - Nothing changed: no empty commit.
+  - Nothing changed: no empty commit. The only exception is the daily check-in workflow
+    (`.github/workflows/daily-commit.yml`), which adds an empty "Daily check-in (no code changes)"
+    commit on days with no other commit credited to MedAmine770, to keep the owner's streak.
 - Never force-push, rewrite history or delete branches unless the owner asks.
 - If a push fails, report why; don't work around it. If GitHub needs a sign-in, give the owner the
   steps. Never ask for a password or token in chat.

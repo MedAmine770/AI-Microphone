@@ -1,0 +1,58 @@
+# Keeps the owner's GitHub streak: once a day, if main has no commit credited to the owner
+# for today (Los Angeles date), add an empty check-in commit authored by the owner.
+name: Daily check-in
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # 03:17 UTC = evening of the same day in Los Angeles
+  workflow_dispatch: {} # "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-check-in
+  cancel-in-progress: false
+
+env:
+  TZ: America/Los_Angeles
+  OWNER_LOGIN: MedAmine770
+  OWNER_NAME: Mohamed Amine Oulahyane
+  OWNER_EMAIL: 149104739+MedAmine770@users.noreply.github.com # GitHub noreply address of MedAmine770
+
+jobs:
+  check-in:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Already a commit credited to the owner today?
+        id: today
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          since="$(date +%Y-%m-%dT00:00:00%:z)"   # midnight today, Los Angeles
+          count="$(gh api "repos/${GITHUB_REPOSITORY}/commits?sha=main&author=${OWNER_LOGIN}&since=${since}&per_page=1" --jq 'length')"
+          echo "Los Angeles date $(date +%F); owner commits on main since ${since}: ${count}"
+          echo "count=${count}" >> "$GITHUB_OUTPUT"
+
+      - name: Empty check-in commit
+        if: steps.today.outputs.count == '0'
+        run: |
+          git config user.name  "${OWNER_NAME}"
+          git config user.email "${OWNER_EMAIL}"
+          now="$(date +%Y-%m-%dT%H:%M:%S%z)"   # Los Angeles time
+          GIT_AUTHOR_DATE="$now" GIT_COMMITTER_DATE="$now" \
+            git commit --allow-empty -m "Daily check-in (no code changes)"
+          # Never force. If main moved meanwhile, merge it in and retry once.
+          if ! git push origin HEAD:main; then
+            git pull --no-rebase --no-edit origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Nothing to do
+        if: steps.today.outputs.count != '0'
+        run: echo "The owner already has a commit on main today. Skipping."
